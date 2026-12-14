@@ -22,7 +22,7 @@
    "geo.region": "US-CO",
    "geo.placename": "Windsor",
    "geo.position": "40.5853;-105.0844",
-   "icbm": "40.5853, -105.0844"
+   "ICBM": "40.5853, -105.0844"
   },
   "header": "shared",
   "footer": "custom",
@@ -78,6 +78,14 @@
     ],
     "areaServed": [
      {
+      "@type": "AdministrativeArea",
+      "name": "Larimer County, CO"
+     },
+     {
+      "@type": "AdministrativeArea",
+      "name": "Weld County, CO"
+     },
+     {
       "@type": "City",
       "name": "Windsor, CO"
      },
@@ -130,6 +138,64 @@
       "name": "Eaton, CO"
      }
     ],
+    "hasOfferCatalog": {
+     "@type": "OfferCatalog",
+     "name": "Detailing packages",
+     "itemListElement": [
+      {
+       "@type": "Offer",
+       "name": "Sonic Detail - Interior Only",
+       "price": "150",
+       "priceCurrency": "USD",
+       "url": "https://aceepro.com/packages/sonic-detail"
+      },
+      {
+       "@type": "Offer",
+       "name": "Sonic Detail - Interior + Exterior",
+       "price": "250",
+       "priceCurrency": "USD",
+       "url": "https://aceepro.com/packages/sonic-detail"
+      },
+      {
+       "@type": "Offer",
+       "name": "Deluxe Detail - Interior Only",
+       "price": "235",
+       "priceCurrency": "USD",
+       "url": "https://aceepro.com/packages/deluxe-detail"
+      },
+      {
+       "@type": "Offer",
+       "name": "Deluxe Detail - Interior + Exterior",
+       "price": "435",
+       "priceCurrency": "USD",
+       "url": "https://aceepro.com/packages/deluxe-detail"
+      },
+      {
+       "@type": "Offer",
+       "name": "ACEE Signature - Interior Only",
+       "price": "425",
+       "priceCurrency": "USD",
+       "url": "https://aceepro.com/packages/acee-signature"
+      },
+      {
+       "@type": "Offer",
+       "name": "ACEE Signature - Interior + Exterior",
+       "price": "850",
+       "priceCurrency": "USD",
+       "url": "https://aceepro.com/packages/acee-signature"
+      }
+     ]
+    },
+    "knowsAbout": [
+     "car detailing",
+     "mobile detailing",
+     "interior detailing",
+     "ceramic coating",
+     "paint correction",
+     "headlight restoration",
+     "trim restoration",
+     "engine bay cleaning"
+    ],
     "sameAs": [
      "https://www.instagram.com/acee_mobile_detailing",
      "https://www.facebook.com/share/1BfzEzGjL2/",
@@ -159,7 +225,12 @@
    "description": "Meet Amos and Cassidy Baldwin, the family behind ACEE Mobile Detailing in Windsor, CO. Mobile and shop car detailing across Northern Colorado. Call (970) 545-8595.",
    "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
   },
-  "geo": {},
+  "geo": {
+   "geo.region": "US-CO",
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
+  },
   "header": "shared",
   "footer": "shared",
   "jsonld": [
@@ -210,7 +281,12 @@
    "description": "Car care tips for Northern Colorado drivers from ACEE Mobile Detailing in Windsor, CO: interior care, winter mag chloride, ceramic coating and more.",
    "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
   },
-  "geo": {},
+  "geo": {
+   "geo.region": "US-CO",
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
+  },
   "header": "shared",
   "footer": "shared",
   "jsonld": [
@@ -261,7 +337,12 @@
    "description": "Now hiring auto detailers in Northern Colorado. Join the family-owned ACEE Mobile Detailing team based in Windsor, CO.",
    "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
   },
-  "geo": {},
+  "geo": {
+   "geo.region": "US-CO",
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
+  },
   "header": "shared",
   "footer": "shared",
   "jsonld": [
@@ -312,7 +393,12 @@
    "description": "Call or text (970) 545-8595 or email info@aceepro.com to book mobile car detailing in Windsor, Fort Collins, Loveland, Greeley and Northern Colorado.",
    "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
   },
-  "geo": {},
+  "geo": {
+   "geo.region": "US-CO",
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
+  },
   "header": "shared",
   "footer": "shared",
   "jsonld": [
@@ -363,7 +449,12 @@
    "description": "Our top package: steam cleaning, ozone treatment, paint enhancement and 1-year ceramic coating. Interior from $425. Windsor and Northern Colorado.",
    "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
   },
-  "geo": {},
+  "geo": {
+   "geo.region": "US-CO",
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
+  },
   "header": "shared",
   "footer": "shared",
   "jsonld": [
@@ -392,6 +483,31 @@
       "item": "https://aceepro.com/packages/acee-signature"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "ACEE Signature Detail",
+    "serviceType": "ACEE Signature Detail",
+    "description": "Our top package: steam cleaning, ozone treatment, paint enhancement and 1-year ceramic coating. Interior from $425. Windsor and Northern Colorado.",
+    "url": "https://aceepro.com/packages/acee-signature",
+    "provider": {
+     "@id": "https://aceepro.com/#business"
+    },
+    "areaServed": [
+     {
+      "@type": "AdministrativeArea",
+      "name": "Larimer County, CO"
+     },
+     {
+      "@type": "AdministrativeArea",
+      "name": "Weld County, CO"
+     },
+     {
+      "@type": "City",
+      "name": "Windsor, CO"
+     }
+    ]
    }
   ]
  },
@@ -414,7 +530,12 @@
    "description": "Deluxe Detail: every interior surface cleaned, shampooed and protected, from $235. Add exterior from $435. Mobile detailing in Windsor and Northern Colorado.",
    "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
   },
-  "geo": {},
+  "geo": {
+   "geo.region": "US-CO",
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
+  },
   "header": "shared",
   "footer": "shared",
   "jsonld": [
@@ -443,6 +564,31 @@
       "item": "https://aceepro.com/packages/deluxe-detail"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Deluxe Detail Package",
+    "serviceType": "Deluxe Detail Package",
+    "description": "Deluxe Detail: every interior surface cleaned, shampooed and protected, from $235. Add exterior from $435. Mobile detailing in Windsor and Northern Colorado.",
+    "url": "https://aceepro.com/packages/deluxe-detail",
+    "provider": {
+     "@id": "https://aceepro.com/#business"
+    },
+    "areaServed": [
+     {
+      "@type": "AdministrativeArea",
+      "name": "Larimer County, CO"
+     },
+     {
+      "@type": "AdministrativeArea",
+      "name": "Weld County, CO"
+     },
+     {
+      "@type": "City",
+      "name": "Windsor, CO"
+     }
+    ]
    }
   ]
  },
@@ -465,7 +611,12 @@
    "description": "Sonic Detail from ACEE Mobile Detailing: a fast interior reset for $150, or $250 with exterior. Mobile service in Windsor and Northern Colorado.",
    "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
   },
-  "geo": {},
+  "geo": {
+   "geo.region": "US-CO",
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
+  },
   "header": "shared",
   "footer": "shared",
   "jsonld": [
@@ -494,6 +645,31 @@
       "item": "https://aceepro.com/packages/sonic-detail"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Sonic Detail Package",
+    "serviceType": "Sonic Detail Package",
+    "description": "Sonic Detail from ACEE Mobile Detailing: a fast interior reset for $150, or $250 with exterior. Mobile service in Windsor and Northern Colorado.",
+    "url": "https://aceepro.com/packages/sonic-detail",
+    "provider": {
+     "@id": "https://aceepro.com/#business"
+    },
+    "areaServed": [
+     {
+      "@type": "AdministrativeArea",
+      "name": "Larimer County, CO"
+     },
+     {
+      "@type": "AdministrativeArea",
+      "name": "Weld County, CO"
+     },
+     {
+      "@type": "City",
+      "name": "Windsor, CO"
+     }
+    ]
    }
   ]
  },
@@ -516,7 +692,12 @@
    "description": "Trusted Northern Colorado businesses that partner with ACEE Mobile Detailing of Windsor, CO.",
    "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
   },
-  "geo": {},
+  "geo": {
+   "geo.region": "US-CO",
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
+  },
   "header": "shared",
   "footer": "shared",
   "jsonld": [
@@ -567,7 +748,12 @@
    "description": "ACEE Mobile Detailing serves Fort Collins, Loveland, Windsor, Timnath, Wellington and surrounding Northern Colorado communities.",
    "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
   },
-  "geo": {},
+  "geo": {
+   "geo.region": "US-CO",
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
+  },
   "header": "shared",
   "footer": "shared",
   "jsonld": [
@@ -618,7 +804,12 @@
    "description": "Mobile car detailing anywhere in Fort Collins, CO. We come to your home or office. Interior, exterior and ceramic coating. Call (970) 545-8595.",
    "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
   },
-  "geo": {},
+  "geo": {
+   "geo.region": "US-CO",
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
+  },
   "header": "shared",
   "footer": "shared",
   "jsonld": [
@@ -653,6 +844,20 @@
       "item": "https://aceepro.com/service-area/fort-collins"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Mobile car detailing in Fort Collins, CO",
+    "serviceType": "Mobile car detailing",
+    "url": "https://aceepro.com/service-area/fort-collins",
+    "provider": {
+     "@id": "https://aceepro.com/#business"
+    },
+    "areaServed": {
+     "@type": "City",
+     "name": "Fort Collins, CO"
+    }
    }
   ]
  },
@@ -677,9 +882,9 @@
   },
   "geo": {
    "geo.region": "US-CO",
-   "geo.placename": "Greeley",
-   "geo.position": "40.4233;-104.7091",
-   "icbm": "40.4233, -104.7091"
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
   },
   "header": "shared",
   "footer": "shared",
@@ -715,6 +920,20 @@
       "item": "https://aceepro.com/service-area/greeley"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Mobile car detailing in Greeley, CO",
+    "serviceType": "Mobile car detailing",
+    "url": "https://aceepro.com/service-area/greeley",
+    "provider": {
+     "@id": "https://aceepro.com/#business"
+    },
+    "areaServed": {
+     "@type": "City",
+     "name": "Greeley, CO"
+    }
    }
   ]
  },
@@ -739,9 +958,9 @@
   },
   "geo": {
    "geo.region": "US-CO",
-   "geo.placename": "Johnstown",
-   "geo.position": "40.3369;-104.9120",
-   "icbm": "40.3369, -104.9120"
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
   },
   "header": "shared",
   "footer": "shared",
@@ -777,6 +996,20 @@
       "item": "https://aceepro.com/service-area/johnstown"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Mobile car detailing in Johnstown, CO",
+    "serviceType": "Mobile car detailing",
+    "url": "https://aceepro.com/service-area/johnstown",
+    "provider": {
+     "@id": "https://aceepro.com/#business"
+    },
+    "areaServed": {
+     "@type": "City",
+     "name": "Johnstown, CO"
+    }
    }
   ]
  },
@@ -801,9 +1034,9 @@
   },
   "geo": {
    "geo.region": "US-CO",
-   "geo.placename": "Loveland",
-   "geo.position": "40.3978;-105.0750",
-   "icbm": "40.3978, -105.0750"
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
   },
   "header": "shared",
   "footer": "shared",
@@ -839,6 +1072,20 @@
       "item": "https://aceepro.com/service-area/loveland"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Mobile car detailing in Loveland, CO",
+    "serviceType": "Mobile car detailing",
+    "url": "https://aceepro.com/service-area/loveland",
+    "provider": {
+     "@id": "https://aceepro.com/#business"
+    },
+    "areaServed": {
+     "@type": "City",
+     "name": "Loveland, CO"
+    }
    }
   ]
  },
@@ -863,9 +1110,9 @@
   },
   "geo": {
    "geo.region": "US-CO",
-   "geo.placename": "Severance",
-   "geo.position": "40.5244;-104.8508",
-   "icbm": "40.5244, -104.8508"
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
   },
   "header": "shared",
   "footer": "shared",
@@ -901,6 +1148,20 @@
       "item": "https://aceepro.com/service-area/severance"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Mobile car detailing in Severance, CO",
+    "serviceType": "Mobile car detailing",
+    "url": "https://aceepro.com/service-area/severance",
+    "provider": {
+     "@id": "https://aceepro.com/#business"
+    },
+    "areaServed": {
+     "@type": "City",
+     "name": "Severance, CO"
+    }
    }
   ]
  },
@@ -925,9 +1186,9 @@
   },
   "geo": {
    "geo.region": "US-CO",
-   "geo.placename": "Timnath",
-   "geo.position": "40.5283;-104.9861",
-   "icbm": "40.5283, -104.9861"
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
   },
   "header": "shared",
   "footer": "shared",
@@ -963,6 +1224,20 @@
       "item": "https://aceepro.com/service-area/timnath"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Mobile car detailing in Timnath, CO",
+    "serviceType": "Mobile car detailing",
+    "url": "https://aceepro.com/service-area/timnath",
+    "provider": {
+     "@id": "https://aceepro.com/#business"
+    },
+    "areaServed": {
+     "@type": "City",
+     "name": "Timnath, CO"
+    }
    }
   ]
  },
@@ -987,9 +1262,9 @@
   },
   "geo": {
    "geo.region": "US-CO",
-   "geo.placename": "Wellington",
-   "geo.position": "40.7036;-105.0086",
-   "icbm": "40.7036, -105.0086"
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
   },
   "header": "shared",
   "footer": "shared",
@@ -1025,6 +1300,20 @@
       "item": "https://aceepro.com/service-area/wellington"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Mobile car detailing in Wellington, CO",
+    "serviceType": "Mobile car detailing",
+    "url": "https://aceepro.com/service-area/wellington",
+    "provider": {
+     "@id": "https://aceepro.com/#business"
+    },
+    "areaServed": {
+     "@type": "City",
+     "name": "Wellington, CO"
+    }
    }
   ]
  },
@@ -1050,8 +1339,8 @@
   "geo": {
    "geo.region": "US-CO",
    "geo.placename": "Windsor",
-   "geo.position": "40.4775;-104.9014",
-   "icbm": "40.4775, -104.9014"
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
   },
   "header": "shared",
   "footer": "shared",
@@ -1087,6 +1376,20 @@
       "item": "https://aceepro.com/service-area/windsor"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Mobile car detailing in Windsor, CO",
+    "serviceType": "Mobile car detailing",
+    "url": "https://aceepro.com/service-area/windsor",
+    "provider": {
+     "@id": "https://aceepro.com/#business"
+    },
+    "areaServed": {
+     "@type": "City",
+     "name": "Windsor, CO"
+    }
    }
   ]
  },
@@ -1109,7 +1412,12 @@
    "description": "Ceramic coating that protects your paint from Colorado sun, mag chloride and road grime. Serving Fort Collins, Windsor and Northern Colorado.",
    "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
   },
-  "geo": {},
+  "geo": {
+   "geo.region": "US-CO",
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
+  },
   "header": "shared",
   "footer": "shared",
   "jsonld": [
@@ -1138,6 +1446,31 @@
       "item": "https://aceepro.com/services/ceramic-coating"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Ceramic Coating in Fort Collins & Windsor, CO",
+    "serviceType": "Ceramic Coating",
+    "description": "Ceramic coating that protects your paint from Colorado sun, mag chloride and road grime. Serving Fort Collins, Windsor and Northern Colorado.",
+    "url": "https://aceepro.com/services/ceramic-coating",
+    "provider": {
+     "@id": "https://aceepro.com/#business"
+    },
+    "areaServed": [
+     {
+      "@type": "AdministrativeArea",
+      "name": "Larimer County, CO"
+     },
+     {
+      "@type": "AdministrativeArea",
+      "name": "Weld County, CO"
+     },
+     {
+      "@type": "City",
+      "name": "Windsor, CO"
+     }
+    ]
    }
   ]
  },
@@ -1160,7 +1493,12 @@
    "description": "Safe, detailed engine bay cleaning and dressing. Mobile service in Fort Collins, Windsor and Northern Colorado by ACEE Mobile Detailing.",
    "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
   },
-  "geo": {},
+  "geo": {
+   "geo.region": "US-CO",
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
+  },
   "header": "shared",
   "footer": "shared",
   "jsonld": [
@@ -1189,6 +1527,31 @@
       "item": "https://aceepro.com/services/engine-bay-cleaning"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Engine Bay Cleaning in Fort Collins & Windsor, CO",
+    "serviceType": "Engine Bay Cleaning",
+    "description": "Safe, detailed engine bay cleaning and dressing. Mobile service in Fort Collins, Windsor and Northern Colorado by ACEE Mobile Detailing.",
+    "url": "https://aceepro.com/services/engine-bay-cleaning",
+    "provider": {
+     "@id": "https://aceepro.com/#business"
+    },
+    "areaServed": [
+     {
+      "@type": "AdministrativeArea",
+      "name": "Larimer County, CO"
+     },
+     {
+      "@type": "AdministrativeArea",
+      "name": "Weld County, CO"
+     },
+     {
+      "@type": "City",
+      "name": "Windsor, CO"
+     }
+    ]
    }
   ]
  },
@@ -1211,7 +1574,12 @@
    "description": "Restore yellow, foggy headlights to clear for better looks and safer night driving. Mobile service in Fort Collins, Windsor and Northern Colorado.",
    "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
   },
-  "geo": {},
+  "geo": {
+   "geo.region": "US-CO",
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
+  },
   "header": "shared",
   "footer": "shared",
   "jsonld": [
@@ -1240,6 +1608,31 @@
       "item": "https://aceepro.com/services/headlight-restoration"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Headlight Restoration in Fort Collins & Windsor, CO",
+    "serviceType": "Headlight Restoration",
+    "description": "Restore yellow, foggy headlights to clear for better looks and safer night driving. Mobile service in Fort Collins, Windsor and Northern Colorado.",
+    "url": "https://aceepro.com/services/headlight-restoration",
+    "provider": {
+     "@id": "https://aceepro.com/#business"
+    },
+    "areaServed": [
+     {
+      "@type": "AdministrativeArea",
+      "name": "Larimer County, CO"
+     },
+     {
+      "@type": "AdministrativeArea",
+      "name": "Weld County, CO"
+     },
+     {
+      "@type": "City",
+      "name": "Windsor, CO"
+     }
+    ]
    }
   ]
  },
@@ -1262,7 +1655,12 @@
    "description": "Professional interior car detailing: vacuum, shampoo, stain and pet hair removal, leather care. Mobile service in Fort Collins, Windsor and Northern Colorado.",
    "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
   },
-  "geo": {},
+  "geo": {
+   "geo.region": "US-CO",
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
+  },
   "header": "shared",
   "footer": "shared",
   "jsonld": [
@@ -1291,6 +1689,31 @@
       "item": "https://aceepro.com/services/interior-detail"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Interior Car Detailing in Fort Collins & Windsor, CO",
+    "serviceType": "Interior Car Detailing",
+    "description": "Professional interior car detailing: vacuum, shampoo, stain and pet hair removal, leather care. Mobile service in Fort Collins, Windsor and Northern Colorado.",
+    "url": "https://aceepro.com/services/interior-detail",
+    "provider": {
+     "@id": "https://aceepro.com/#business"
+    },
+    "areaServed": [
+     {
+      "@type": "AdministrativeArea",
+      "name": "Larimer County, CO"
+     },
+     {
+      "@type": "AdministrativeArea",
+      "name": "Weld County, CO"
+     },
+     {
+      "@type": "City",
+      "name": "Windsor, CO"
+     }
+    ]
    }
   ]
  },
@@ -1313,7 +1736,12 @@
    "description": "Remove swirls, scratches and oxidation with professional paint correction. Serving Fort Collins, Windsor and Northern Colorado.",
    "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
   },
-  "geo": {},
+  "geo": {
+   "geo.region": "US-CO",
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
+  },
   "header": "shared",
   "footer": "shared",
   "jsonld": [
@@ -1342,20 +1770,45 @@
       "item": "https://aceepro.com/services/paint-correction"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Paint Correction in Fort Collins & Windsor, CO",
+    "serviceType": "Paint Correction",
+    "description": "Remove swirls, scratches and oxidation with professional paint correction. Serving Fort Collins, Windsor and Northern Colorado.",
+    "url": "https://aceepro.com/services/paint-correction",
+    "provider": {
+     "@id": "https://aceepro.com/#business"
+    },
+    "areaServed": [
+     {
+      "@type": "AdministrativeArea",
+      "name": "Larimer County, CO"
+     },
+     {
+      "@type": "AdministrativeArea",
+      "name": "Weld County, CO"
+     },
+     {
+      "@type": "City",
+      "name": "Windsor, CO"
+     }
+    ]
    }
   ]
  },
  "/services/sonic-complete-detail": {
   "title": "Sonic Complete Detail | Interior + Exterior | Fort Collins & Windsor",
   "description": "Sonic Complete: interior reset plus hand wash, wheels and exterior glass. Mobile service in Fort Collins, Windsor and Northern Colorado.",
-  "canonical": "https://aceepro.com/services/sonic-complete-detail",
+  "canonical": "https://aceepro.com/services/sonic-detail",
   "keywords": null,
   "og": {
    "type": "website",
    "site_name": "ACEE Mobile Detailing",
    "title": "Sonic Complete Detail | Interior + Exterior | Fort Collins & Windsor",
    "description": "Sonic Complete: interior reset plus hand wash, wheels and exterior glass. Mobile service in Fort Collins, Windsor and Northern Colorado.",
-   "url": "https://aceepro.com/services/sonic-complete-detail",
+   "url": "https://aceepro.com/services/sonic-detail",
    "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
   },
   "twitter": {
@@ -1364,10 +1817,15 @@
    "description": "Sonic Complete: interior reset plus hand wash, wheels and exterior glass. Mobile service in Fort Collins, Windsor and Northern Colorado.",
    "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
   },
-  "geo": {},
+  "geo": {
+   "geo.region": "US-CO",
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
+  },
   "header": "shared",
   "footer": "shared",
-  "sitemap": true,
+  "sitemap": false,
   "jsonld": [
    {
     "@context": "https://schema.org",
@@ -1416,7 +1874,12 @@
    "description": "Quick, affordable mobile car detailing in Fort Collins, Windsor and Northern Colorado. Interior from $150. Book online with ACEE Mobile Detailing.",
    "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
   },
-  "geo": {},
+  "geo": {
+   "geo.region": "US-CO",
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
+  },
   "header": "shared",
   "footer": "shared",
   "jsonld": [
@@ -1445,6 +1908,31 @@
       "item": "https://aceepro.com/services/sonic-detail"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Sonic Detail Service",
+    "serviceType": "Sonic Detail Service",
+    "description": "Quick, affordable mobile car detailing in Fort Collins, Windsor and Northern Colorado. Interior from $150. Book online with ACEE Mobile Detailing.",
+    "url": "https://aceepro.com/services/sonic-detail",
+    "provider": {
+     "@id": "https://aceepro.com/#business"
+    },
+    "areaServed": [
+     {
+      "@type": "AdministrativeArea",
+      "name": "Larimer County, CO"
+     },
+     {
+      "@type": "AdministrativeArea",
+      "name": "Weld County, CO"
+     },
+     {
+      "@type": "City",
+      "name": "Windsor, CO"
+     }
+    ]
    }
   ]
  },
@@ -1467,7 +1955,12 @@
    "description": "Bring faded black plastic trim back to a rich, deep finish. Mobile service in Fort Collins, Windsor and Northern Colorado.",
    "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
   },
-  "geo": {},
+  "geo": {
+   "geo.region": "US-CO",
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
+  },
   "header": "shared",
   "footer": "shared",
   "jsonld": [
@@ -1496,6 +1989,31 @@
       "item": "https://aceepro.com/services/trim-restoration"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Trim Restoration in Fort Collins & Windsor, CO",
+    "serviceType": "Trim Restoration",
+    "description": "Bring faded black plastic trim back to a rich, deep finish. Mobile service in Fort Collins, Windsor and Northern Colorado.",
+    "url": "https://aceepro.com/services/trim-restoration",
+    "provider": {
+     "@id": "https://aceepro.com/#business"
+    },
+    "areaServed": [
+     {
+      "@type": "AdministrativeArea",
+      "name": "Larimer County, CO"
+     },
+     {
+      "@type": "AdministrativeArea",
+      "name": "Weld County, CO"
+     },
+     {
+      "@type": "City",
+      "name": "Windsor, CO"
+     }
+    ]
    }
   ]
  },
@@ -1518,7 +2036,12 @@
    "description": "Give her more than flowers: a professional car detail from ACEE Mobile Detailing paired with Audra Rose Floral. Northern Colorado.",
    "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
   },
-  "geo": {},
+  "geo": {
+   "geo.region": "US-CO",
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
+  },
   "header": "custom",
   "footer": "custom",
   "jsonld": [
@@ -1569,7 +2092,12 @@
    "description": "Family-owned car detailing shop in Windsor, CO, with mobile detailing in Windsor and across Northern Colorado. Interior, exterior, ceramic coating. Book online or call (970) 545-8595.",
    "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
   },
-  "geo": {},
+  "geo": {
+   "geo.region": "US-CO",
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
+  },
   "header": "none",
   "footer": "shared",
   "noindex": true,
@@ -1594,7 +2122,12 @@
    "description": "ACEE Mobile Detailing partners with Zero Zero Two. Get your car detailed while you play.",
    "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
   },
-  "geo": {},
+  "geo": {
+   "geo.region": "US-CO",
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
+  },
   "header": "shared",
   "footer": "shared",
   "jsonld": [

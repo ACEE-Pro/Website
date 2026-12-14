@@ -36,7 +36,15 @@ BUSINESS={"@context":"https://schema.org","@type":"AutoWash","@id":f"{SITE}/#bus
  "geo":{"@type":"GeoCoordinates","latitude":40.5853,"longitude":-105.0844},
  "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"17:00"}],
  "founder":[{"@type":"Person","name":"Amos Baldwin"},{"@type":"Person","name":"Cassidy Baldwin"}],
- "areaServed":[{"@type":"City","name":c+", CO"} for c in ["Windsor","Fort Collins","Loveland","Greeley","Timnath","Wellington","Severance","Johnstown","Berthoud","Laporte","Milliken","Evans","Eaton"]],
+ "areaServed":[{"@type":"AdministrativeArea","name":"Larimer County, CO"},{"@type":"AdministrativeArea","name":"Weld County, CO"}]+[{"@type":"City","name":c+", CO"} for c in ["Windsor","Fort Collins","Loveland","Greeley","Timnath","Wellington","Severance","Johnstown","Berthoud","Laporte","Milliken","Evans","Eaton"]],
+ "hasOfferCatalog":{"@type":"OfferCatalog","name":"Detailing packages","itemListElement":[
+   {"@type":"Offer","name":"Sonic Detail - Interior Only","price":"150","priceCurrency":"USD","url":SITE+"/packages/sonic-detail"},
+   {"@type":"Offer","name":"Sonic Detail - Interior + Exterior","price":"250","priceCurrency":"USD","url":SITE+"/packages/sonic-detail"},
+   {"@type":"Offer","name":"Deluxe Detail - Interior Only","price":"235","priceCurrency":"USD","url":SITE+"/packages/deluxe-detail"},
+   {"@type":"Offer","name":"Deluxe Detail - Interior + Exterior","price":"435","priceCurrency":"USD","url":SITE+"/packages/deluxe-detail"},
+   {"@type":"Offer","name":"ACEE Signature - Interior Only","price":"425","priceCurrency":"USD","url":SITE+"/packages/acee-signature"},
+   {"@type":"Offer","name":"ACEE Signature - Interior + Exterior","price":"850","priceCurrency":"USD","url":SITE+"/packages/acee-signature"}]},
+ "knowsAbout":["car detailing","mobile detailing","interior detailing","ceramic coating","paint correction","headlight restoration","trim restoration","engine bay cleaning"],
  "sameAs":["https://www.instagram.com/acee_mobile_detailing","https://www.facebook.com/share/1BfzEzGjL2/","https://youtube.com/@aceemobiledetailing","https://www.tiktok.com/@acee.mobile.detailing","https://www.bbb.org/us/co/fort-collins/profile/auto-detailing/acee-mobile-detailing-llc-0805-46153288"]}
 def crumbs(route,title):
     if route in ('/','/404'): return None
@@ -54,11 +62,19 @@ for route,e in m.items():
     url=SITE+('/' if route=='/' else route)
     e['canonical']=None if route=='/404' else url
     if route=='/service-areas/windsor': e['canonical']=SITE+'/service-area/windsor'; e['sitemap']=False
-    if route=='/services/sonic-complete-detail': e['sitemap']=True
+    if route=='/services/sonic-complete-detail': e['canonical']=SITE+'/services/sonic-detail'; e['sitemap']=False
     if route=='/404': e['noindex']=True
     e['og']={'type':'website','site_name':BIZ,'title':e['title'],'description':e.get('description') or '','url':e['canonical'] or SITE+'/','image':SHARE}
     e['twitter']={'card':'summary_large_image','title':e['title'],'description':e.get('description') or '','image':SHARE}
     e['jsonld']=[BUSINESS] if route=='/' else [x for x in [{"@context":"https://schema.org","@id":f"{SITE}/#business","@type":"AutoWash","name":BIZ,"url":SITE+"/","telephone":"+1-970-545-8595"} , crumbs(route,e['title'])] if x]
+    if route.startswith(('/services/','/packages/')) and route!='/services/sonic-complete-detail':
+        e['jsonld'].append({"@context":"https://schema.org","@type":"Service","name":e['title'].split(' | ')[0],"serviceType":e['title'].split(' | ')[0].split(' in ')[0],
+          "description":e.get('description') or '',"url":url,"provider":{"@id":f"{SITE}/#business"},
+          "areaServed":[{"@type":"AdministrativeArea","name":"Larimer County, CO"},{"@type":"AdministrativeArea","name":"Weld County, CO"},{"@type":"City","name":"Windsor, CO"}]})
+    if route.startswith('/service-area/'):
+        town=e['title'].split(' | ')[0].replace('Mobile Car Detailing in ','').replace('Mobile Detailing ','').strip()
+        e['jsonld'].append({"@context":"https://schema.org","@type":"Service","name":f"Mobile car detailing in {town}","serviceType":"Mobile car detailing","url":url,"provider":{"@id":f"{SITE}/#business"},"areaServed":{"@type":"City","name":town}})
+    e['geo']={"geo.region":"US-CO","geo.placename":"Windsor","geo.position":"40.5853;-105.0844","ICBM":"40.5853, -105.0844"}
     if route=='/404': e['jsonld']=[]
 json.dump(m,open(p,'w'),indent=1)
 # keep the footer's Windsor link on the canonical URL

@@ -1,0 +1,115 @@
+{
+"services/paint-correction": [
+ ["h2","What Is Paint Correction?"],
+ ["p","Paint correction is the process of machine-polishing a vehicle's clear coat to level out swirl marks, light scratches, water spots and oxidation. Instead of hiding defects under wax, correction removes a microscopic layer of clear coat so the surface reflects light evenly again. The result is deeper color, sharper reflections and a gloss that a wash alone can't bring back."],
+ ["p","Here in Windsor and across Larimer and Weld counties, paint takes a beating: high-altitude UV, automatic car washes, winter mag chloride, gravel road dust and hard water spots all dull the finish over time. Correction is how we bring that finish back before protecting it."],
+ ["h2","Our Paint Correction Process"],
+ ["steps",["Inspect the paint under bright light and measure where it needs work","Hand wash, decontaminate with clay bar and remove iron and tar","Tape off trim, badges and sensitive edges","Machine-polish in one or more stages, depending on the defects","Wipe down and re-inspect, then recommend protection such as sealant or ceramic coating"]],
+ ["h2","Is Paint Correction Right for Your Vehicle?"],
+ ["list",["You see spiderweb swirls in direct sunlight","Your dark paint looks hazy or dull even after a wash","You're preparing a vehicle to sell or trade in","You're planning a ceramic coating and want the best possible finish under it"]],
+ ["p","Because every vehicle starts in a different condition, paint correction is quoted by estimate after a quick inspection. We serve Windsor, Fort Collins, Loveland, Greeley, Timnath, Severance, Wellington, Johnstown and the rest of Northern Colorado, or you can drop off at our Windsor shop."],
+ ["faq",[["How long does paint correction take?","It depends on the size of the vehicle and how many polishing stages the paint needs. Most correction jobs take most of a day. We give you a time estimate when we quote."],
+         ["Can paint correction remove every scratch?","No. If a scratch catches your fingernail it has usually gone through the clear coat and can't be safely polished out. We'll tell you up front what can and can't be corrected."],
+         ["Should I get ceramic coating after paint correction?","We recommend it. Correction makes the paint look its best, and a coating helps keep it that way by resisting UV, grime and water spots."],
+         ["Where do you offer paint correction?","At our shop at 7287 Greenridge Rd Unit 2B in Windsor, CO, and on-site across Larimer and Weld counties when conditions allow."]]]
+],
+"services/engine-bay-cleaning": [
+ ["h2","Why Clean Your Engine Bay?"],
+ ["p","An engine bay collects dust, leaves, road salt and oily grime. In Northern Colorado, mag chloride and gravel road dust get pulled in through the grille all winter. A clean engine bay makes leaks easier to spot, helps rubber and plastic parts last longer, and makes a big difference when you sell or trade in your vehicle."],
+ ["h2","How We Clean Engine Bays Safely"],
+ ["steps",["Let the engine cool and cover sensitive electrical parts and the intake","Blow out loose debris and leaves","Apply a safe degreaser and agitate with detail brushes","Rinse with low pressure, not a pressure washer blast","Dry with air and towels, then dress plastics and rubber for a clean, factory look"]],
+ ["h2","Good Times to Book an Engine Bay Detail"],
+ ["list",["Before listing a car or truck for sale","After a winter of mag chloride and slush","When you're buying a used vehicle and want a fresh start","As part of our ACEE Signature package, which includes engine bay cleaning"]],
+ ["p","Engine bay cleaning is available as an add-on to any package and is priced after a quick look. We serve Windsor, Fort Collins, Loveland, Greeley and the surrounding Larimer and Weld County communities."],
+ ["faq",[["Is it safe to wash an engine bay?","Yes, when it's done carefully. We cover sensitive parts, use low pressure and dry everything afterward."],
+         ["Does the ACEE Signature package include engine bay cleaning?","Yes. Engine bay cleaning is part of the ACEE Signature Interior + Exterior package."],
+         ["Can you clean the engine bay at my home?","In most cases, yes. We bring the equipment to you anywhere in our Northern Colorado service area."]]]
+],
+"services/headlight-restoration": [
+ ["h2","Why Headlights Turn Yellow"],
+ ["p","Modern headlight lenses are made of polycarbonate with a factory UV coating. Over time, sun exposure breaks that coating down. At Northern Colorado's altitude, UV is stronger, so lenses here often yellow and haze faster. Cloudy lenses don't just look old. They scatter light and can make night driving noticeably harder."],
+ ["h2","Our Headlight Restoration Process"],
+ ["steps",["Clean the lens and tape off the surrounding paint and trim","Sand away the failed, oxidized layer in progressive grits","Polish the lens back to optical clarity","Apply a UV-protective sealant to slow future yellowing"]],
+ ["h2","Signs You Need Headlight Restoration"],
+ ["list",["Lenses look yellow, foggy or chalky","Your low beams seem dim on dark county roads","Water spots or cracks in the old coating","You're getting a vehicle ready to sell"]],
+ ["p","Headlight restoration is included in our ACEE Signature Interior + Exterior package and is also available as a stand-alone service, priced after a quick look. Customers in Windsor, Fort Collins, Loveland, Greeley and across Larimer and Weld counties book it with us."],
+ ["faq",[["How long does headlight restoration last?","It depends on sun exposure and how the car is stored. The UV sealant we apply helps the clarity last much longer than polishing alone."],
+         ["Is restoration cheaper than new headlights?","Almost always. New headlight assemblies can be expensive, and most hazy lenses can be restored."],
+         ["Can you do headlight restoration at my house?","Yes. We do it on-site in our Northern Colorado service area or at our Windsor shop."]]]
+],
+"services/trim-restoration": [
+ ["h2","Why Black Trim Fades in Colorado"],
+ ["p","Unpainted black plastic on bumpers, mirrors, fender flares and window trim fades to gray and chalky white under strong UV. High-altitude sun, dry air and winter chemicals speed that up across Windsor, Fort Collins, Greeley and the rest of Northern Colorado. Faded trim makes an otherwise clean vehicle look years older."],
+ ["h2","How We Restore Trim"],
+ ["steps",["Deep-clean the plastic to remove old dressings, wax residue and oxidation","Dry and prep the surface so the product bonds","Apply a dedicated trim restorer for a rich, even black","Protect against UV so the finish lasts"]],
+ ["h2","What Trim Restoration Helps With"],
+ ["list",["Gray or chalky bumpers and fender flares","White wax stains on black plastic","Faded window and roof trim","Getting a truck or SUV ready to sell"]],
+ ["p","Black trim restoration is part of our ACEE Signature Interior + Exterior package and is also available as an add-on, priced after a quick look. We serve Windsor and communities across Larimer and Weld counties."],
+ ["faq",[["Is trim restoration the same as tire shine?","No. Shine products sit on top and wash off quickly. Restoration cleans out the oxidation and uses a product made to bond to plastic."],
+         ["Does the ACEE Signature package include trim restoration?","Yes. Black trim restoration is included in ACEE Signature Interior + Exterior."],
+         ["Can you restore trim at my home or office?","Yes, anywhere in our Northern Colorado service area."]]]
+],
+"services/ceramic-coating": [
+ ["h2","Ceramic Coating for Northern Colorado Conditions"],
+ ["p","A ceramic coating bonds to your paint and creates a slick, hydrophobic layer that resists UV, road film, bugs, bird droppings and water spots. In Windsor and the rest of Larimer and Weld counties, that means easier washes after winter mag chloride, less fading from high-altitude sun and better protection from gravel road dust."],
+ ["faq",[["Do you offer ceramic coating in Windsor, CO?","Yes. We apply ceramic coatings at our Windsor shop and on-site across Northern Colorado when weather allows."],
+         ["Is a 1-year ceramic coating included in any package?","Yes. Our ACEE Signature Interior + Exterior package includes a 1-year ceramic coating."]]]
+],
+"services/interior-detail": [
+ ["faq",[["Do you offer interior detailing in Windsor and Greeley?","Yes. We detail interiors across Windsor, Fort Collins, Loveland, Greeley and the rest of Larimer and Weld counties, at your home, office or our Windsor shop."]]]
+],
+"services/sonic-detail": [
+ ["h2","Who the Sonic Detail Is For"],
+ ["p","The Sonic Detail is our starting package: $150 for the interior on any vehicle, or $250 with the exterior added. It takes about an hour and is built for busy families and commuters in Windsor, Fort Collins, Greeley and across Northern Colorado who want a clean car again without a full-day detail."],
+ ["list",["Regular upkeep between deeper details","Commuter cars with crumbs, dust and fingerprints","Getting a car clean before a trip or event","First-time customers who want to try ACEE"]],
+ ["faq",[["How much is a Sonic Detail?","$150 for Interior Only on all vehicles, or $250 for Interior + Exterior."],
+         ["How long does a Sonic Detail take?","About 1 hour for interior only. Interior + Exterior runs about 2 to 3 hours."]]]
+],
+"packages/sonic-detail": [
+ ["h2","What to Expect"],
+ ["p","The Sonic Detail is ACEE's starting package and our quickest service. For $150 we reset the interior of any vehicle: dash and plastics wiped down, seats and carpets vacuumed, leather cleaned and interior glass cleaned. Add the exterior for $250 total and we hand wash the body, clean wheels, tires and wheel wells, remove bugs and clean the outside glass."],
+ ["p","Sonic interiors take about an hour, so it's easy to fit in at home, at work or at our Windsor shop. It's the most popular way for Windsor, Fort Collins, Loveland and Greeley drivers to keep a car clean between deeper details."],
+ ["h2","Sonic vs. Deluxe"],
+ ["p","Sonic is a fast, thorough clean. Deluxe goes deeper with shampoo and stain removal, door jambs, full UV protection and, with exterior, clay bar decontamination and paint protection. If your interior has stains, pet hair or heavy buildup, Deluxe is usually the better fit."]
+],
+"packages/deluxe-detail": [
+ ["h2","What Makes the Deluxe Detail Different"],
+ ["p","The Deluxe Detail is a complete interior detail. Every plastic and vinyl surface is cleaned, door jambs are detailed, upholstery and carpets are shampooed with stain removal, leather is cleaned and conditioned, and the interior gets full UV protection. Add exterior and we also clay bar the paint, remove tar, sap and bugs, detail the gas cap and door jambs, and protect the paint and glass."],
+ ["p","Interior pricing is $235 for sedans, small SUVs and small pickups, and $275 for XL vehicles, large SUVs, large pickups and vans. Interior + Exterior is $435 or $475. Most Deluxe details take about 2 to 3 hours."],
+ ["h2","Best For"],
+ ["list",["Family vehicles with spills, crumbs and stains","Cars that haven't been detailed in a while","Seasonal resets after a Colorado winter or summer road trips","Vehicles going up for sale"]],
+ ["p","We bring the Deluxe Detail to homes and workplaces across Windsor, Fort Collins, Loveland, Greeley, Timnath, Severance, Wellington and Johnstown, or you can drop off at our Windsor shop."]
+],
+"packages/acee-signature": [
+ ["h2","Our Most Complete Detail"],
+ ["p","ACEE Signature is the package for people who want their vehicle to look and feel new. Inside, it includes full steam cleaning and extraction, upholstery and carpet shampoo, headliner cleaning, leather cleaning and conditioning, ozone treatment for odors and full UV protection. Interior pricing is $425 for sedans, small SUVs and small pickups, and $475 for XL vehicles, large SUVs, large pickups and vans."],
+ ["p","Signature Interior + Exterior ($850 or $1,100) adds everything in our exterior detail plus engine bay cleaning, black trim restoration, headlight restoration, a gloss enhancement that removes surface-level defects, and a 1-year ceramic coating. Plan on about 4 to 6 hours, depending on condition."],
+ ["h2","Who Chooses ACEE Signature"],
+ ["list",["Owners who plan to keep their vehicle for years","Used-car buyers who want a true fresh start","Sellers who want the highest trade-in or sale value","Anyone with odors, heavy stains or faded trim and headlights"]]
+],
+"about": [
+ ["h2","ACEE Mobile Detailing at a Glance"],
+ ["facts",[["Business","ACEE Mobile Detailing LLC"],["Founded by","Amos and Cassidy Baldwin"],["Shop","7287 Greenridge Rd Unit 2B, Windsor, CO 80550"],["Phone","(970) 545-8595 (call or text)"],["Email","info@aceepro.com"],["Hours","Monday to Friday, 8am to 5pm"],["Service","Mobile detailing at your home or work, plus drop-off at our Windsor shop"],["Service area","Windsor, Fort Collins, Loveland, Greeley, Timnath, Severance, Wellington, Johnstown and communities across Larimer and Weld counties"],["Packages","Sonic Detail (from $150), Deluxe Detail (from $235), ACEE Signature (from $425)"],["Reviews","150+ five-star Google reviews"],["Insurance","Fully insured"]]],
+ ["h2","Rooted in Windsor, Serving Northern Colorado"],
+ ["p","ACEE started as a family leap of faith, and it's still run that way. Amos and Cassidy built the business in Windsor to give families back their time, and every detail we do follows the same idea: treat each vehicle the way we would treat our own, show up when we say we will, and make the whole experience easy."],
+ ["p","Today our team, including technicians like Nehemiah, details cars, trucks, SUVs and vans across Larimer and Weld counties. Customers book us for quick interior resets, deep family-car cleanups, work-truck rescues, and full protection packages with paint correction and ceramic coating."]
+],
+"contact": [
+ ["h2","How Booking Works"],
+ ["steps",["Book online through our booking page, or call or text (970) 545-8595","Pick your package and vehicle size, or ask us for a custom quote","Choose mobile service at your home or work, or drop off at our Windsor shop","We confirm your appointment and reach out if we need details"]],
+ ["h2","Where We Work"],
+ ["p","Our shop is at 7287 Greenridge Rd Unit 2B, Windsor, CO 80550. We bring mobile detailing to Windsor, Fort Collins, Loveland, Greeley, Timnath, Severance, Wellington, Johnstown and nearby communities in Larimer and Weld counties."],
+ ["faq",[["What's the fastest way to reach ACEE?","Call or text (970) 545-8595. You can also email info@aceepro.com or book online any time."],
+         ["Do you have a physical location?","Yes. Our shop is at 7287 Greenridge Rd Unit 2B in Windsor, CO. Drop-off is available by appointment."],
+         ["Which areas do you cover?","Windsor and communities across Larimer and Weld counties, including Fort Collins, Loveland, Greeley, Timnath, Severance, Wellington and Johnstown."]]]
+],
+"service-area": [
+ ["h2","Based in Windsor, Serving Larimer and Weld Counties"],
+ ["p","ACEE Mobile Detailing is based at 7287 Greenridge Rd Unit 2B in Windsor, CO. Windsor sits right on the line between Larimer and Weld counties, which puts us within a short drive of most of Northern Colorado. We bring mobile detailing to your home or work, or you can drop off at our Windsor shop."],
+ ["h3","Larimer County"],
+ ["p","Fort Collins, Loveland, Timnath, Wellington, Windsor and nearby communities like Laporte, Bellvue and Berthoud."],
+ ["h3","Weld County"],
+ ["p","Greeley, Severance, Johnstown, Milliken, Evans, Eaton, Garden City, Pierce, Nunn, Lucerne and the rest of west Weld County."],
+ ["p","Don't see your town? If you're in Northern Colorado, call or text (970) 545-8595 and we'll let you know if we can come to you."]
+]
+}

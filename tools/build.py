@@ -37,6 +37,10 @@ urls=[]
 for route,e in meta.items():
     src=f'{S}/pages'+('/index' if route=='/' else route)+'.html'
     body=open(src).read().strip().replace('{{> header}}',HEADER).replace('{{> footer}}',FOOTER)
+    faqs=[(html.unescape(re.sub(r'<[^>]+>','',q)).strip(),html.unescape(re.sub(r'<[^>]+>','',a)).strip()) for q,a in re.findall(r'<div class="bg-card[^"]*"[^>]*>\s*<h3[^>]*>(.*?)</h3>\s*<p[^>]*>(.*?)</p>\s*</div>',body,re.S)]
+    faqs=[x for x in dict.fromkeys(faqs) if x[0].endswith('?')]
+    e=dict(e); e['jsonld']=list(e.get('jsonld',[]))
+    if faqs and route!='/404': e['jsonld'].append({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in faqs]})
     head=HEAD.replace('{{title}}',E(e['title'])).replace('{{meta}}',metatags(e))
     doc=f'<!DOCTYPE html>\n<html lang="en">\n<head>\n{head}\n</head>\n<body>\n<div id="root">{img(body)}</div>\n<script src="/js/main.js" defer></script>\n</body>\n</html>\n'
     dst=f'{OUT}/404.html' if route=='/404' else OUT+('/index.html' if route=='/' else route+'/index.html')
@@ -48,5 +52,7 @@ for u in sorted(urls,key=lambda u:(u!='/',u.count('/'),u)):
     sm.append(f'  <url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod></url>')
 sm.append('</urlset>')
 open(f'{OUT}/sitemap.xml','w').write('\n'.join(sm)+'\n')
-open(f'{OUT}/robots.txt','w').write(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
+bots=['Googlebot','Bingbot','GPTBot','OAI-SearchBot','ChatGPT-User','ClaudeBot','Claude-SearchBot','PerplexityBot','Google-Extended','Applebot','Applebot-Extended','DuckDuckBot']
+open(f'{OUT}/robots.txt','w').write('# Search engines and AI assistants are welcome to read this site.\n'+''.join(f'User-agent: {x}\nAllow: /\n\n' for x in bots)+f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
+if os.path.exists(f'{S}/llms.txt'): shutil.copy2(f'{S}/llms.txt',f'{OUT}/llms.txt')
 print(f'built {len(meta)} pages, sitemap {len(urls)} urls, preview={PREVIEW}')
