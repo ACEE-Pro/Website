@@ -22,6 +22,7 @@ for page,blocks in C.items():
     # anchor: before the CTA section with Book Online Now!, else before Explore/Find Us/FAQ, else before </main>
     anchors=[r'<section(?:(?!<section).)*?Book Online Now!',r'<section(?:(?!<section).)*?Find Us',r'<section(?:(?!<section).)*?Surrounding Cities',r'</main>']
     if page=='about': anchors=[r'</main>']
+    if page.startswith('service-area/'): anchors=[r'<section(?:(?!<section).)*?(?:Also Serving|Nearby Cities We Serve)',r'</main>']
     if page=='service-area': anchors=[r'<section(?:(?!<section).)*?Fort Collins, CO</h2>']
     for a in anchors:
         m=re.search(a,s,re.S)

@@ -1,0 +1,30 @@
+<section class="acee-band acee-band-dark" id="price-calculator" aria-labelledby="calc-title">
+  <div class="container mx-auto px-4">
+    <div class="acee-calc">
+      <div class="acee-calc-intro">
+        <p class="acee-eyebrow">Instant price</p>
+        <h2 id="calc-title">Build your detail</h2>
+        <p>Pick a package, your vehicle and how much you want done. Prices are the same ones we charge, with no hidden fees. Final price can change for heavy pet hair, stains or extra dirt.</p>
+      </div>
+      <form class="acee-calc-form" onsubmit="return false">
+        <fieldset><legend>1. Package</legend>
+          <label><input type="radio" name="pkg" value="sonic" checked/><span><b>Sonic</b><small>Quick reset, about 1 hr</small></span></label>
+          <label><input type="radio" name="pkg" value="deluxe"/><span><b>Deluxe</b><small>Full interior detail</small></span></label>
+          <label><input type="radio" name="pkg" value="signature"/><span><b>ACEE Signature</b><small>Our most complete</small></span></label>
+        </fieldset>
+        <fieldset><legend>2. Vehicle</legend>
+          <label><input type="radio" name="size" value="std" checked/><span><b>Sedan / small SUV</b><small>or small pickup</small></span></label>
+          <label><input type="radio" name="size" value="xl"/><span><b>XL / large SUV</b><small>large pickup or van</small></span></label>
+        </fieldset>
+        <fieldset><legend>3. Coverage</legend>
+          <label><input type="radio" name="cov" value="int" checked/><span><b>Interior only</b></span></label>
+          <label><input type="radio" name="cov" value="full"/><span><b>Interior + exterior</b></span></label>
+        </fieldset>
+        <div class="acee-calc-out" aria-live="polite">
+          <div><span class="acee-calc-price" id="calc-price">$150</span><span class="acee-calc-note" id="calc-note">Sonic Detail, interior only</span></div>
+          <a class="acee-btn" href="https://app.urable.com/virtual-shop/gcps4J2CbBRbtyAAWeKE" target="_blank" rel="noopener noreferrer">Book this detail</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>

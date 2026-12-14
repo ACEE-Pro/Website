@@ -1,2 +1,92 @@
 .acee-dd-menu{position:absolute;top:100%;left:0;margin-top:.5rem;min-width:14rem;background:#fff;color:rgb(15,7,76);border-radius:.5rem;padding:.25rem;box-shadow:0 10px 30px rgba(0,0,0,.2);z-index:60}
 .acee-dd-menu[hidden],.acee-mobile[hidden],.acee-acc-panel[hidden]{display:none}
+
+/* ===== Modern layer (Dec 2026) ===== */
+:root{--acee-navy:#0f074c;--acee-navy-2:#1a1060;--acee-blue:#0057ad;--acee-sky:#6c8fc4;--acee-glow:#4da3ff;--acee-ink:#120a45}
+html{scroll-behavior:smooth}
+body{background:#fbfbfe;-webkit-font-smoothing:antialiased}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+
+/* Glass nav that tightens on scroll */
+nav.fixed{background:rgba(15,7,76,.82)!important;backdrop-filter:saturate(160%) blur(14px);-webkit-backdrop-filter:saturate(160%) blur(14px);transition:box-shadow .3s,background .3s}
+nav.fixed.is-scrolled{background:rgba(15,7,76,.94)!important;box-shadow:0 10px 30px -12px rgba(15,7,76,.55)}
+
+/* Section backgrounds: soft glow + fine dot texture on light bands, deep gradient on dark */
+section.bg-background{position:relative;isolation:isolate}
+section.bg-background:nth-of-type(even)::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(60% 50% at 100% 0%,rgba(77,163,255,.10),transparent 70%),radial-gradient(50% 40% at 0% 100%,rgba(15,7,76,.06),transparent 70%),
+  radial-gradient(rgba(15,7,76,.07) 1px,transparent 1px) 0 0/22px 22px}
+section.bg-secondary{background:radial-gradient(80% 60% at 85% 10%,rgba(77,163,255,.22),transparent 60%),radial-gradient(60% 50% at 10% 90%,rgba(108,143,196,.18),transparent 60%),linear-gradient(180deg,#0f074c,#0a0438)!important}
+
+/* Cards and buttons */
+.bg-card,.rounded-xl.border,.rounded-lg.border{transition:transform .25s ease,box-shadow .25s ease,border-color .25s}
+.bg-card:hover{transform:translateY(-3px);box-shadow:0 18px 40px -18px rgba(15,7,76,.35);border-color:rgba(0,87,173,.35)}
+a.inline-flex.rounded-lg,a.inline-flex.rounded-md{border-radius:999px}
+h1,h2{letter-spacing:-.01em}
+
+/* Scroll reveal (respects reduced motion) */
+.acee-reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.acee-reveal.is-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.acee-reveal{opacity:1;transform:none;transition:none}.bg-card:hover{transform:none}html{scroll-behavior:auto}.acee-marquee-track{animation:none!important}}
+
+/* Shared widget bits */
+.acee-band{padding:72px 0;position:relative;overflow:hidden}
+.acee-band-dark{color:#fff;background:radial-gradient(70% 60% at 90% 0%,rgba(77,163,255,.28),transparent 60%),radial-gradient(60% 60% at 0% 100%,rgba(108,143,196,.22),transparent 60%),linear-gradient(160deg,#120a52,#0a0438)}
+.acee-band-soft{background:linear-gradient(180deg,#f2f5fb,#fbfbfe)}
+.acee-eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--acee-glow);margin-bottom:.5rem}
+.acee-band-soft .acee-eyebrow{color:var(--acee-blue)}
+.acee-band h2{font-family:"Playfair Display",Georgia,serif;font-size:clamp(1.9rem,3.5vw,2.8rem);font-weight:700;line-height:1.1;margin-bottom:.75rem}
+.acee-band-soft h2{color:var(--acee-navy)}
+.acee-btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:0 1.5rem;border-radius:999px;font-weight:700;background:linear-gradient(135deg,#ffffff,#dce9ff);color:var(--acee-navy);box-shadow:0 10px 30px -10px rgba(77,163,255,.6);transition:transform .2s}
+.acee-btn:hover{transform:translateY(-2px)}
+
+/* Stats */
+.acee-stats{padding:28px 0;background:linear-gradient(90deg,#0f074c,#1a1060 50%,#0f074c);color:#fff}
+.acee-stats-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.acee-stat{display:flex;flex-direction:column;align-items:center;text-align:center;padding:10px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08)}
+.acee-stat-num{font-family:"Playfair Display",Georgia,serif;font-size:clamp(1.8rem,3vw,2.4rem);font-weight:700;line-height:1.1;background:linear-gradient(135deg,#fff,#a9cfff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.acee-stat-label{font-size:.85rem;color:rgba(255,255,255,.75);margin-top:4px}
+@media(max-width:767px){.acee-stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Price calculator */
+.acee-calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:40px;align-items:start}
+.acee-calc-intro p{color:rgba(255,255,255,.78);max-width:34ch}
+.acee-calc-form{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:24px;backdrop-filter:blur(8px)}
+.acee-calc-form fieldset{border:0;margin:0 0 18px;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.acee-calc-form legend{font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:8px;width:100%}
+.acee-calc-form label{flex:1 1 140px;cursor:pointer}
+.acee-calc-form input{position:absolute;opacity:0;pointer-events:none}
+.acee-calc-form label span{display:flex;flex-direction:column;gap:2px;min-height:56px;justify-content:center;padding:10px 14px;border-radius:14px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.04);transition:all .2s}
+.acee-calc-form label small{color:rgba(255,255,255,.6);font-size:.78rem}
+.acee-calc-form input:checked+span{background:#fff;color:var(--acee-navy);border-color:#fff;box-shadow:0 10px 30px -12px rgba(77,163,255,.8)}
+.acee-calc-form input:checked+span small{color:rgba(15,7,76,.65)}
+.acee-calc-form input:focus-visible+span{outline:3px solid var(--acee-glow);outline-offset:2px}
+.acee-calc-out{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:8px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12)}
+.acee-calc-price{display:block;font-family:"Playfair Display",Georgia,serif;font-size:clamp(2.4rem,5vw,3.4rem);font-weight:700;line-height:1}
+.acee-calc-note{display:block;color:rgba(255,255,255,.7);font-size:.9rem;margin-top:4px}
+@media(max-width:860px){.acee-calc{grid-template-columns:minmax(0,1fr);gap:20px}}
+
+/* Area checker */
+.acee-area{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+.acee-area p{color:#4b5563}
+.acee-area-box input{width:100%;min-height:56px;font-size:1.05rem;padding:0 20px;border-radius:999px;border:2px solid rgba(15,7,76,.15);background:#fff;color:var(--acee-navy);box-shadow:0 12px 30px -18px rgba(15,7,76,.4)}
+.acee-area-box input:focus{outline:none;border-color:var(--acee-blue);box-shadow:0 0 0 4px rgba(0,87,173,.15)}
+.acee-area-result{min-height:1.6em;margin-top:12px;font-weight:600;color:var(--acee-navy)!important}
+.acee-area-result a{color:var(--acee-blue);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:767px){.acee-area{grid-template-columns:minmax(0,1fr);gap:16px}}
+
+/* Review marquee (home review grid gets auto-scrolling on wide screens) */
+.acee-marquee{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.acee-marquee-track{display:flex;gap:20px;width:max-content;animation:acee-scroll 70s linear infinite}
+.acee-marquee:hover .acee-marquee-track{animation-play-state:paused}
+.acee-marquee-track>*{width:340px;flex:none}
+@keyframes acee-scroll{to{transform:translateX(-50%)}}
+
+/* Sticky mobile call/book bar */
+.acee-mobilebar{display:none}
+@media(max-width:767px){
+  .acee-mobilebar{display:flex;gap:10px;position:fixed;left:12px;right:12px;bottom:12px;z-index:70;padding:8px;border-radius:999px;background:rgba(15,7,76,.92);backdrop-filter:blur(12px);box-shadow:0 16px 40px -12px rgba(15,7,76,.6)}
+  .acee-mobilebar a{flex:1;min-height:48px;display:flex;align-items:center;justify-content:center;border-radius:999px;font-weight:700;color:#fff}
+  .acee-mobilebar-book{background:#fff;color:var(--acee-navy)!important}
+  body{padding-bottom:84px}
+}

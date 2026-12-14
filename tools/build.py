@@ -36,7 +36,8 @@ shutil.copytree(f'{S}/static',OUT)
 urls=[]
 for route,e in meta.items():
     src=f'{S}/pages'+('/index' if route=='/' else route)+'.html'
-    body=open(src).read().strip().replace('{{> header}}',HEADER).replace('{{> footer}}',FOOTER)
+    body=open(src).read().strip()
+    for _ in range(3): body=re.sub(r'\{\{> ([\w/-]+)\}\}',lambda mm: part(mm.group(1)),body)
     faqs=[(html.unescape(re.sub(r'<[^>]+>','',q)).strip(),html.unescape(re.sub(r'<[^>]+>','',a)).strip()) for q,a in re.findall(r'<div class="bg-card[^"]*"[^>]*>\s*<h3[^>]*>(.*?)</h3>\s*<p[^>]*>(.*?)</p>\s*</div>',body,re.S)]
     faqs=[x for x in dict.fromkeys(faqs) if x[0].endswith('?')]
     e=dict(e); e['jsonld']=list(e.get('jsonld',[]))

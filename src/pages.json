@@ -786,22 +786,22 @@
   ]
  },
  "/service-area/fort-collins": {
-  "title": "Mobile Car Detailing in Fort Collins, CO | ACEE Mobile Detailing",
-  "description": "Mobile car detailing anywhere in Fort Collins, CO. We come to your home or office. Interior, exterior and ceramic coating. Call (970) 545-8595.",
+  "title": "Mobile Car Detailing Fort Collins, CO | Interior, Exterior & Ceramic | ACEE",
+  "description": "Top-rated mobile car detailing in Fort Collins, CO. We come to your home or work: interior detailing, exterior, ceramic coating and more. From $150. Call (970) 545-8595.",
   "canonical": "https://aceepro.com/service-area/fort-collins",
   "keywords": null,
   "og": {
    "type": "website",
    "site_name": "ACEE Mobile Detailing",
-   "title": "Mobile Car Detailing in Fort Collins, CO | ACEE Mobile Detailing",
-   "description": "Mobile car detailing anywhere in Fort Collins, CO. We come to your home or office. Interior, exterior and ceramic coating. Call (970) 545-8595.",
+   "title": "Mobile Car Detailing Fort Collins, CO | Interior, Exterior & Ceramic | ACEE",
+   "description": "Top-rated mobile car detailing in Fort Collins, CO. We come to your home or work: interior detailing, exterior, ceramic coating and more. From $150. Call (970) 545-8595.",
    "url": "https://aceepro.com/service-area/fort-collins",
    "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
   },
   "twitter": {
    "card": "summary_large_image",
-   "title": "Mobile Car Detailing in Fort Collins, CO | ACEE Mobile Detailing",
-   "description": "Mobile car detailing anywhere in Fort Collins, CO. We come to your home or office. Interior, exterior and ceramic coating. Call (970) 545-8595.",
+   "title": "Mobile Car Detailing Fort Collins, CO | Interior, Exterior & Ceramic | ACEE",
+   "description": "Top-rated mobile car detailing in Fort Collins, CO. We come to your home or work: interior detailing, exterior, ceramic coating and more. From $150. Call (970) 545-8595.",
    "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
   },
   "geo": {
@@ -840,7 +840,7 @@
      {
       "@type": "ListItem",
       "position": 3,
-      "name": "Mobile Car Detailing in Fort Collins, CO",
+      "name": "Mobile Car Detailing Fort Collins, CO",
       "item": "https://aceepro.com/service-area/fort-collins"
      }
     ]
@@ -848,7 +848,7 @@
    {
     "@context": "https://schema.org",
     "@type": "Service",
-    "name": "Mobile car detailing in Fort Collins, CO",
+    "name": "Mobile car detailing in Mobile Car Detailing Fort Collins, CO",
     "serviceType": "Mobile car detailing",
     "url": "https://aceepro.com/service-area/fort-collins",
     "provider": {
@@ -856,7 +856,7 @@
     },
     "areaServed": {
      "@type": "City",
-     "name": "Fort Collins, CO"
+     "name": "Mobile Car Detailing Fort Collins, CO"
     }
    }
   ]
@@ -1014,22 +1014,22 @@
   ]
  },
  "/service-area/loveland": {
-  "title": "Mobile Detailing Loveland, CO | ACEE Mobile Detailing",
-  "description": "Top-rated mobile car detailing in Loveland, CO. Interior, exterior & ceramic coating \u2014 we come to you.",
+  "title": "Mobile Car Detailing Loveland, CO | Interior, Exterior & Ceramic | ACEE",
+  "description": "Mobile car detailing in Loveland, CO at your home or work. Interior detailing, exterior, ceramic coating and more from a 5-star, family-owned team. From $150.",
   "canonical": "https://aceepro.com/service-area/loveland",
   "keywords": "mobile detailing Loveland CO, car detailing Loveland Colorado, mobile car detailing Loveland, auto detailing Loveland, Loveland car cleaning, Centerra detailing, Sweetheart City car detailing",
   "og": {
    "type": "website",
    "site_name": "ACEE Mobile Detailing",
-   "title": "Mobile Detailing Loveland, CO | ACEE Mobile Detailing",
-   "description": "Top-rated mobile car detailing in Loveland, CO. Interior, exterior & ceramic coating \u2014 we come to you.",
+   "title": "Mobile Car Detailing Loveland, CO | Interior, Exterior & Ceramic | ACEE",
+   "description": "Mobile car detailing in Loveland, CO at your home or work. Interior detailing, exterior, ceramic coating and more from a 5-star, family-owned team. From $150.",
    "url": "https://aceepro.com/service-area/loveland",
    "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
   },
   "twitter": {
    "card": "summary_large_image",
-   "title": "Mobile Detailing Loveland, CO | ACEE Mobile Detailing",
-   "description": "Top-rated mobile car detailing in Loveland, CO. Interior, exterior & ceramic coating \u2014 we come to you.",
+   "title": "Mobile Car Detailing Loveland, CO | Interior, Exterior & Ceramic | ACEE",
+   "description": "Mobile car detailing in Loveland, CO at your home or work. Interior detailing, exterior, ceramic coating and more from a 5-star, family-owned team. From $150.",
    "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
   },
   "geo": {
@@ -1068,7 +1068,7 @@
      {
       "@type": "ListItem",
       "position": 3,
-      "name": "Mobile Detailing Loveland, CO",
+      "name": "Mobile Car Detailing Loveland, CO",
       "item": "https://aceepro.com/service-area/loveland"
      }
     ]
@@ -1076,7 +1076,7 @@
    {
     "@context": "https://schema.org",
     "@type": "Service",
-    "name": "Mobile car detailing in Loveland, CO",
+    "name": "Mobile car detailing in Mobile Car Detailing Loveland, CO",
     "serviceType": "Mobile car detailing",
     "url": "https://aceepro.com/service-area/loveland",
     "provider": {
@@ -1084,7 +1084,7 @@
     },
     "areaServed": {
      "@type": "City",
-     "name": "Loveland, CO"
+     "name": "Mobile Car Detailing Loveland, CO"
     }
    }
   ]
