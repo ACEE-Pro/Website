@@ -72,8 +72,8 @@ if(inp&&out){
   inp.addEventListener('input',check);inp.addEventListener('change',check);
 }
 
-// auto-scrolling reviews on the homepage "More Happy Clients" block
-var h=[].slice.call(document.querySelectorAll('h2')).filter(function(x){return /More Happy Clients/.test(x.textContent);})[0];
+// auto-scrolling reviews on the homepage "What Our Clients Say" block
+var h=[].slice.call(document.querySelectorAll('h2')).filter(function(x){return /What Our Clients Say/.test(x.textContent);})[0];
 if(h&&!reduce&&window.innerWidth>767){
   var sec=h.closest('section'),grid=null;
   sec.querySelectorAll('div').forEach(function(d){if(!grid&&d.children.length>=6)grid=d;});
