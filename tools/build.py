@@ -45,7 +45,7 @@ for route,e in meta.items():
 today=datetime.date.today().isoformat()
 sm=['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 for u in sorted(urls,key=lambda u:(u!='/',u.count('/'),u)):
-    sm.append(f'  <url><loc>{SITE}{"" if u=="/" else u}</loc><lastmod>{today}</lastmod></url>')
+    sm.append(f'  <url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod></url>')
 sm.append('</urlset>')
 open(f'{OUT}/sitemap.xml','w').write('\n'.join(sm)+'\n')
 open(f'{OUT}/robots.txt','w').write(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
