@@ -27,6 +27,10 @@ if(!reduce&&'IntersectionObserver' in window){
   var targets=document.querySelectorAll('main section h2, main section .bg-card, main section .grid > *, .acee-stat, .acee-calc, .acee-area');
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
   targets.forEach(function(t){if(t.getBoundingClientRect().top>window.innerHeight){t.classList.add('acee-reveal');io.observe(t);}});
+  // safety net: never leave content hidden (full-page screenshots, crawlers, fast jumps)
+  var showAll=function(){document.querySelectorAll('.acee-reveal:not(.is-in)').forEach(function(t){t.classList.add('is-in');});};
+  window.addEventListener('load',function(){setTimeout(showAll,2500);});
+  window.addEventListener('beforeprint',showAll);
 }
 
 // animated counters
