@@ -2,6 +2,8 @@
 --preview adds <meta name="robots" content="noindex"> (the Cloudflare preview also sends a noindex header).
 Images: src/images.json maps old Lovable paths to SEO names in src/static/images/.
 If an image file is missing locally the page falls back to the live aceepro.com copy."""
+import time
+VER=time.strftime("%Y%m%d%H%M")
 import json,os,re,html,shutil,sys,datetime
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 S=f'{R}/src'; OUT=f'{R}/public'; SITE='https://aceepro.com'
@@ -43,7 +45,8 @@ for route,e in meta.items():
     e=dict(e); e['jsonld']=list(e.get('jsonld',[]))
     if faqs and route!='/404': e['jsonld'].append({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in faqs]})
     head=HEAD.replace('{{title}}',E(e['title'])).replace('{{meta}}',metatags(e))
-    doc=f'<!DOCTYPE html>\n<html lang="en">\n<head>\n{head}\n</head>\n<body>\n<div id="root">{img(body)}</div>\n<script src="/js/main.js" defer></script>\n</body>\n</html>\n'
+    head=head.replace('.css"','.css?v='+VER+'"')
+    doc=f'<!DOCTYPE html>\n<html lang="en">\n<head>\n{head}\n</head>\n<body>\n<div id="root">{img(body)}</div>\n<script src="/js/main.js?v={VER}" defer></script>\n</body>\n</html>\n'
     dst=f'{OUT}/404.html' if route=='/404' else OUT+('/index.html' if route=='/' else route+'/index.html')
     os.makedirs(os.path.dirname(dst),exist_ok=True); open(dst,'w').write(doc)
     if route!='/404' and not e.get('noindex') and e.get('sitemap',True): urls.append(route)
