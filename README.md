@@ -1,10 +1,23 @@
-# ACEE Mobile Detailing site, phase 1 (exact copy of aceepro.com)
+# ACEE Mobile Detailing website (aceepro.com rebuild)
 
-Pulled Dec 14 2026 from the live Lovable site with TinyFish (Branson approved). Nothing on the live site, Lovable or domain was changed.
+Static site rebuilt from the live Lovable site (Dec 2026). No framework, no build server needed: `public/` is the finished site.
 
-- `public/` is the finished static site: 51 pages + 404, same URLs, wording, prices, layout and Lovable's own compiled CSS.
-- Images, the BBB seal, Google Map and YouTube embeds still load from aceepro.com/Google/YouTube (hotlinked). Before launch the ~40 photos in aceepro.com/assets must be copied into `public/assets/` (Lovable GitHub export or Amos's originals).
-- Preview-only changes: `noindex` robots meta on every page, Facebook pixel and Google site-verification left out. Remove noindex + re-add those at launch.
-- Recreated by hand (not in the scraped HTML): Services/More nav dropdowns, mobile menu, and the Deluxe/Signature "Included with..." dropdown lists (read from the live site by clicking them open).
-- Rebuild: `python3 tools/build.py` (reads `scrape/pages.json`, `scrape/accordions.json`, `tools/site.js`; paths inside are /home/user/..., adjust).
-- Deploy: any static host. Plan is a private GitHub repo + Cloudflare (Branson's account).
+## Folders
+- `src/partials/` shared `head.html`, `header.html` (nav), `footer.html`. Edit once, every page updates.
+- `src/pages/` one file per page (body only, `{{> header}}` / `{{> footer}}` placeholders). Path = URL.
+- `src/pages.json` per-page SEO: title, description, canonical, social tags, JSON-LD, sitemap on/off.
+- `src/static/css/` `lovable.css` (original compiled styles) + `site.css` (our additions).
+- `src/static/js/main.js` dropdown menus, mobile menu, package "what's included" toggles.
+- `src/static/images/` photos with SEO file names (map in `src/images.json`).
+- `originals/` untouched backup of every file pulled from the old Lovable site. Never edit.
+- `public/` BUILD OUTPUT, do not edit by hand. Includes `sitemap.xml`, `robots.txt`.
+- `tools/build.py` builds `src/` -> `public/`. `tools/seo.py` sets titles/descriptions/schema.
+
+## Build
+    python3 tools/seo.py       # only after changing SEO settings in it
+    python3 tools/build.py --preview   # preview: adds noindex
+    python3 tools/build.py             # launch build: no noindex
+
+## Preview
+https://acee-preview.bm-client-previews.workers.dev reads `public/` from `main` (about 1 minute delay).
+Before launch: run the build WITHOUT `--preview`, point aceepro.com at the new host, and keep Lovable as a fallback.
