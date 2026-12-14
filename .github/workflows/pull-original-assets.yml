@@ -1,0 +1,33 @@
+name: Back up original images from aceepro.com
+on:
+  workflow_dispatch:
+  push:
+    paths: ['tools/asset-list.txt', '.github/workflows/pull-original-assets.yml']
+permissions:
+  contents: write
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download each listed file from the live site (untouched originals)
+        run: |
+          mkdir -p originals/aceepro.com
+          while read -r p; do
+            [ -z "$p" ] && continue
+            out="originals/aceepro.com${p}"
+            mkdir -p "$(dirname "$out")"
+            code=$(curl -sS -L -o "$out" -w '%{http_code}' "https://aceepro.com${p}" || echo 000)
+            echo "$code $p"
+            if [ "$code" != "200" ]; then rm -f "$out"; fi
+          done < tools/asset-list.txt
+          mkdir -p originals/social
+          curl -sSL -o originals/social/og-image.png "https://paige-images-production.s3.amazonaws.com/f170de30-c2a4-43d5-8d6b-72dfa2cf75ba.png" || true
+          ls -la originals/aceepro.com/assets originals/social
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add originals
+          git diff --cached --quiet || git commit -m "Back up original images from aceepro.com"
+          git push
