@@ -223,3 +223,4 @@ h1,h2{letter-spacing:-.01em}
 .acee-ba-grid:has(> .acee-ba-item:only-child){grid-template-columns:minmax(0,360px);justify-content:center}
 .acee-ba-grid:has(> .acee-ba-item:nth-child(2):last-child){grid-template-columns:repeat(2,minmax(0,360px));justify-content:center}
 @media (max-width:600px){.acee-ba-grid:has(> .acee-ba-item:nth-child(2):last-child){grid-template-columns:1fr}}
+.ax-panel .acee-btn-ghost,.ax-sec .acee-btn-ghost{color:#0d0551!important;border-color:rgba(13,5,81,.25)}

@@ -2214,5 +2214,684 @@
     ]
    }
   ]
+ },
+ "/blog/mobile-detailing-vs-car-wash": {
+  "title": "Mobile Detailing vs. Car Wash in Northern Colorado | ACEE Blog",
+  "description": "Car wash or mobile detail? What each one actually does for your paint and interior, what it costs in time, and when a detail is worth it in Windsor and Fort Collins.",
+  "header": "shared",
+  "footer": "custom",
+  "article": {
+   "@context": "https://schema.org",
+   "@type": "BlogPosting",
+   "headline": "Why Mobile Detailing Beats a Trip Through the Car Wash",
+   "description": "Car wash or mobile detail? What each one actually does for your paint and interior, what it costs in time, and when a detail is worth it in Windsor and Fort Collins.",
+   "datePublished": "2026-03-05",
+   "dateModified": "2026-03-05",
+   "image": "https://aceepro.com/images/mobile-car-detailing-windsor-co.jpg",
+   "mainEntityOfPage": "https://aceepro.com/blog/mobile-detailing-vs-car-wash",
+   "author": {
+    "@type": "Organization",
+    "name": "ACEE Mobile Detailing",
+    "url": "https://aceepro.com/"
+   },
+   "publisher": {
+    "@id": "https://aceepro.com/#business"
+   }
+  },
+  "canonical": "https://aceepro.com/blog/mobile-detailing-vs-car-wash",
+  "og": {
+   "type": "article",
+   "site_name": "ACEE Mobile Detailing",
+   "title": "Mobile Detailing vs. Car Wash in Northern Colorado | ACEE Blog",
+   "description": "Car wash or mobile detail? What each one actually does for your paint and interior, what it costs in time, and when a detail is worth it in Windsor and Fort Collins.",
+   "url": "https://aceepro.com/blog/mobile-detailing-vs-car-wash",
+   "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
+  },
+  "twitter": {
+   "card": "summary_large_image",
+   "title": "Mobile Detailing vs. Car Wash in Northern Colorado | ACEE Blog",
+   "description": "Car wash or mobile detail? What each one actually does for your paint and interior, what it costs in time, and when a detail is worth it in Windsor and Fort Collins.",
+   "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
+  },
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@id": "https://aceepro.com/#business",
+    "@type": "AutoWash",
+    "name": "ACEE Mobile Detailing",
+    "url": "https://aceepro.com/",
+    "telephone": "+1-970-545-8595"
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://aceepro.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://aceepro.com/blog"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Mobile Detailing vs. Car Wash in Northern Colorado",
+      "item": "https://aceepro.com/blog/mobile-detailing-vs-car-wash"
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Why Mobile Detailing Beats a Trip Through the Car Wash",
+    "description": "Car wash or mobile detail? What each one actually does for your paint and interior, what it costs in time, and when a detail is worth it in Windsor and Fort Collins.",
+    "datePublished": "2026-03-05",
+    "dateModified": "2026-03-05",
+    "image": "https://aceepro.com/images/mobile-car-detailing-windsor-co.jpg",
+    "mainEntityOfPage": "https://aceepro.com/blog/mobile-detailing-vs-car-wash",
+    "author": {
+     "@type": "Organization",
+     "name": "ACEE Mobile Detailing",
+     "url": "https://aceepro.com/"
+    },
+    "publisher": {
+     "@id": "https://aceepro.com/#business"
+    }
+   }
+  ],
+  "geo": {
+   "geo.region": "US-CO",
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
+  }
+ },
+ "/blog/ceramic-coating-guide": {
+  "title": "Ceramic Coating Guide: Is It Worth It in Colorado? | ACEE Blog",
+  "description": "What ceramic coating is, what it does and does not do, how long it lasts, and whether it is worth it for cars in Windsor, Fort Collins and Northern Colorado.",
+  "header": "shared",
+  "footer": "custom",
+  "article": {
+   "@context": "https://schema.org",
+   "@type": "BlogPosting",
+   "headline": "The Ultimate Guide to Ceramic Coating in Colorado",
+   "description": "What ceramic coating is, what it does and does not do, how long it lasts, and whether it is worth it for cars in Windsor, Fort Collins and Northern Colorado.",
+   "datePublished": "2026-02-22",
+   "dateModified": "2026-02-22",
+   "image": "https://aceepro.com/images/ceramic-coating-windsor-co.jpg",
+   "mainEntityOfPage": "https://aceepro.com/blog/ceramic-coating-guide",
+   "author": {
+    "@type": "Organization",
+    "name": "ACEE Mobile Detailing",
+    "url": "https://aceepro.com/"
+   },
+   "publisher": {
+    "@id": "https://aceepro.com/#business"
+   }
+  },
+  "canonical": "https://aceepro.com/blog/ceramic-coating-guide",
+  "og": {
+   "type": "article",
+   "site_name": "ACEE Mobile Detailing",
+   "title": "Ceramic Coating Guide: Is It Worth It in Colorado? | ACEE Blog",
+   "description": "What ceramic coating is, what it does and does not do, how long it lasts, and whether it is worth it for cars in Windsor, Fort Collins and Northern Colorado.",
+   "url": "https://aceepro.com/blog/ceramic-coating-guide",
+   "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
+  },
+  "twitter": {
+   "card": "summary_large_image",
+   "title": "Ceramic Coating Guide: Is It Worth It in Colorado? | ACEE Blog",
+   "description": "What ceramic coating is, what it does and does not do, how long it lasts, and whether it is worth it for cars in Windsor, Fort Collins and Northern Colorado.",
+   "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
+  },
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@id": "https://aceepro.com/#business",
+    "@type": "AutoWash",
+    "name": "ACEE Mobile Detailing",
+    "url": "https://aceepro.com/",
+    "telephone": "+1-970-545-8595"
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://aceepro.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://aceepro.com/blog"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Ceramic Coating Guide: Is It Worth It in Colorado?",
+      "item": "https://aceepro.com/blog/ceramic-coating-guide"
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "The Ultimate Guide to Ceramic Coating in Colorado",
+    "description": "What ceramic coating is, what it does and does not do, how long it lasts, and whether it is worth it for cars in Windsor, Fort Collins and Northern Colorado.",
+    "datePublished": "2026-02-22",
+    "dateModified": "2026-02-22",
+    "image": "https://aceepro.com/images/ceramic-coating-windsor-co.jpg",
+    "mainEntityOfPage": "https://aceepro.com/blog/ceramic-coating-guide",
+    "author": {
+     "@type": "Organization",
+     "name": "ACEE Mobile Detailing",
+     "url": "https://aceepro.com/"
+    },
+    "publisher": {
+     "@id": "https://aceepro.com/#business"
+    }
+   }
+  ],
+  "geo": {
+   "geo.region": "US-CO",
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
+  }
+ },
+ "/blog/how-often-should-you-detail-your-car": {
+  "title": "How Often Should You Detail Your Car in Colorado? | ACEE Blog",
+  "description": "A practical detailing schedule for Northern Colorado drivers, based on how you use your car, kids and pets, parking and the seasons.",
+  "header": "shared",
+  "footer": "custom",
+  "article": {
+   "@context": "https://schema.org",
+   "@type": "BlogPosting",
+   "headline": "How Often Should You Detail Your Car?",
+   "description": "A practical detailing schedule for Northern Colorado drivers, based on how you use your car, kids and pets, parking and the seasons.",
+   "datePublished": "2026-02-10",
+   "dateModified": "2026-02-10",
+   "image": "https://aceepro.com/images/interior-car-detailing-northern-colorado.jpg",
+   "mainEntityOfPage": "https://aceepro.com/blog/how-often-should-you-detail-your-car",
+   "author": {
+    "@type": "Organization",
+    "name": "ACEE Mobile Detailing",
+    "url": "https://aceepro.com/"
+   },
+   "publisher": {
+    "@id": "https://aceepro.com/#business"
+   }
+  },
+  "canonical": "https://aceepro.com/blog/how-often-should-you-detail-your-car",
+  "og": {
+   "type": "article",
+   "site_name": "ACEE Mobile Detailing",
+   "title": "How Often Should You Detail Your Car in Colorado? | ACEE Blog",
+   "description": "A practical detailing schedule for Northern Colorado drivers, based on how you use your car, kids and pets, parking and the seasons.",
+   "url": "https://aceepro.com/blog/how-often-should-you-detail-your-car",
+   "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
+  },
+  "twitter": {
+   "card": "summary_large_image",
+   "title": "How Often Should You Detail Your Car in Colorado? | ACEE Blog",
+   "description": "A practical detailing schedule for Northern Colorado drivers, based on how you use your car, kids and pets, parking and the seasons.",
+   "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
+  },
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@id": "https://aceepro.com/#business",
+    "@type": "AutoWash",
+    "name": "ACEE Mobile Detailing",
+    "url": "https://aceepro.com/",
+    "telephone": "+1-970-545-8595"
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://aceepro.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://aceepro.com/blog"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How Often Should You Detail Your Car in Colorado?",
+      "item": "https://aceepro.com/blog/how-often-should-you-detail-your-car"
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "How Often Should You Detail Your Car?",
+    "description": "A practical detailing schedule for Northern Colorado drivers, based on how you use your car, kids and pets, parking and the seasons.",
+    "datePublished": "2026-02-10",
+    "dateModified": "2026-02-10",
+    "image": "https://aceepro.com/images/interior-car-detailing-northern-colorado.jpg",
+    "mainEntityOfPage": "https://aceepro.com/blog/how-often-should-you-detail-your-car",
+    "author": {
+     "@type": "Organization",
+     "name": "ACEE Mobile Detailing",
+     "url": "https://aceepro.com/"
+    },
+    "publisher": {
+     "@id": "https://aceepro.com/#business"
+    }
+   }
+  ],
+  "geo": {
+   "geo.region": "US-CO",
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
+  }
+ },
+ "/blog/interior-detailing-tips-for-pet-owners": {
+  "title": "Car Interior Tips for Dog Owners: Pet Hair, Smells, Scratches | ACEE Blog",
+  "description": "How to keep pet hair, muddy paws and dog smell under control in your car, plus what a professional pet hair removal detail does that a vacuum cannot.",
+  "header": "shared",
+  "footer": "custom",
+  "article": {
+   "@context": "https://schema.org",
+   "@type": "BlogPosting",
+   "headline": "Interior Detailing Tips for Pet Owners",
+   "description": "How to keep pet hair, muddy paws and dog smell under control in your car, plus what a professional pet hair removal detail does that a vacuum cannot.",
+   "datePublished": "2026-01-28",
+   "dateModified": "2026-01-28",
+   "image": "https://aceepro.com/images/before-after/subaru-front-interior-after-car-detailing-northern-colorado.webp",
+   "mainEntityOfPage": "https://aceepro.com/blog/interior-detailing-tips-for-pet-owners",
+   "author": {
+    "@type": "Organization",
+    "name": "ACEE Mobile Detailing",
+    "url": "https://aceepro.com/"
+   },
+   "publisher": {
+    "@id": "https://aceepro.com/#business"
+   }
+  },
+  "canonical": "https://aceepro.com/blog/interior-detailing-tips-for-pet-owners",
+  "og": {
+   "type": "article",
+   "site_name": "ACEE Mobile Detailing",
+   "title": "Car Interior Tips for Dog Owners: Pet Hair, Smells, Scratches | ACEE Blog",
+   "description": "How to keep pet hair, muddy paws and dog smell under control in your car, plus what a professional pet hair removal detail does that a vacuum cannot.",
+   "url": "https://aceepro.com/blog/interior-detailing-tips-for-pet-owners",
+   "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
+  },
+  "twitter": {
+   "card": "summary_large_image",
+   "title": "Car Interior Tips for Dog Owners: Pet Hair, Smells, Scratches | ACEE Blog",
+   "description": "How to keep pet hair, muddy paws and dog smell under control in your car, plus what a professional pet hair removal detail does that a vacuum cannot.",
+   "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
+  },
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@id": "https://aceepro.com/#business",
+    "@type": "AutoWash",
+    "name": "ACEE Mobile Detailing",
+    "url": "https://aceepro.com/",
+    "telephone": "+1-970-545-8595"
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://aceepro.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://aceepro.com/blog"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Car Interior Tips for Dog Owners: Pet Hair, Smells, Scratches",
+      "item": "https://aceepro.com/blog/interior-detailing-tips-for-pet-owners"
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Interior Detailing Tips for Pet Owners",
+    "description": "How to keep pet hair, muddy paws and dog smell under control in your car, plus what a professional pet hair removal detail does that a vacuum cannot.",
+    "datePublished": "2026-01-28",
+    "dateModified": "2026-01-28",
+    "image": "https://aceepro.com/images/before-after/subaru-front-interior-after-car-detailing-northern-colorado.webp",
+    "mainEntityOfPage": "https://aceepro.com/blog/interior-detailing-tips-for-pet-owners",
+    "author": {
+     "@type": "Organization",
+     "name": "ACEE Mobile Detailing",
+     "url": "https://aceepro.com/"
+    },
+    "publisher": {
+     "@id": "https://aceepro.com/#business"
+    }
+   }
+  ],
+  "geo": {
+   "geo.region": "US-CO",
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
+  }
+ },
+ "/blog/protecting-car-paint-colorado-weather": {
+  "title": "How to Protect Car Paint in Colorado: Sun, Mag Chloride, Hail | ACEE Blog",
+  "description": "High-altitude UV, winter mag chloride, hail season and dusty roads. How each one damages paint in Northern Colorado and what actually protects it.",
+  "header": "shared",
+  "footer": "custom",
+  "article": {
+   "@context": "https://schema.org",
+   "@type": "BlogPosting",
+   "headline": "Protecting Your Car's Paint in Colorado Weather",
+   "description": "High-altitude UV, winter mag chloride, hail season and dusty roads. How each one damages paint in Northern Colorado and what actually protects it.",
+   "datePublished": "2026-01-15",
+   "dateModified": "2026-01-15",
+   "image": "https://aceepro.com/images/exterior-car-detailing-windsor-co.jpg",
+   "mainEntityOfPage": "https://aceepro.com/blog/protecting-car-paint-colorado-weather",
+   "author": {
+    "@type": "Organization",
+    "name": "ACEE Mobile Detailing",
+    "url": "https://aceepro.com/"
+   },
+   "publisher": {
+    "@id": "https://aceepro.com/#business"
+   }
+  },
+  "canonical": "https://aceepro.com/blog/protecting-car-paint-colorado-weather",
+  "og": {
+   "type": "article",
+   "site_name": "ACEE Mobile Detailing",
+   "title": "How to Protect Car Paint in Colorado: Sun, Mag Chloride, Hail | ACEE Blog",
+   "description": "High-altitude UV, winter mag chloride, hail season and dusty roads. How each one damages paint in Northern Colorado and what actually protects it.",
+   "url": "https://aceepro.com/blog/protecting-car-paint-colorado-weather",
+   "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
+  },
+  "twitter": {
+   "card": "summary_large_image",
+   "title": "How to Protect Car Paint in Colorado: Sun, Mag Chloride, Hail | ACEE Blog",
+   "description": "High-altitude UV, winter mag chloride, hail season and dusty roads. How each one damages paint in Northern Colorado and what actually protects it.",
+   "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
+  },
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@id": "https://aceepro.com/#business",
+    "@type": "AutoWash",
+    "name": "ACEE Mobile Detailing",
+    "url": "https://aceepro.com/",
+    "telephone": "+1-970-545-8595"
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://aceepro.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://aceepro.com/blog"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How to Protect Car Paint in Colorado: Sun, Mag Chloride, Hail",
+      "item": "https://aceepro.com/blog/protecting-car-paint-colorado-weather"
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Protecting Your Car's Paint in Colorado Weather",
+    "description": "High-altitude UV, winter mag chloride, hail season and dusty roads. How each one damages paint in Northern Colorado and what actually protects it.",
+    "datePublished": "2026-01-15",
+    "dateModified": "2026-01-15",
+    "image": "https://aceepro.com/images/exterior-car-detailing-windsor-co.jpg",
+    "mainEntityOfPage": "https://aceepro.com/blog/protecting-car-paint-colorado-weather",
+    "author": {
+     "@type": "Organization",
+     "name": "ACEE Mobile Detailing",
+     "url": "https://aceepro.com/"
+    },
+    "publisher": {
+     "@id": "https://aceepro.com/#business"
+    }
+   }
+  ],
+  "geo": {
+   "geo.region": "US-CO",
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
+  }
+ },
+ "/blog/benefits-of-regular-exterior-detailing": {
+  "title": "Benefits of Regular Exterior Detailing | ACEE Mobile Detailing Blog",
+  "description": "Regular exterior detailing protects paint, helps resale value and makes a car safer to drive. What is included and how it differs from a wash.",
+  "header": "shared",
+  "footer": "custom",
+  "article": {
+   "@context": "https://schema.org",
+   "@type": "BlogPosting",
+   "headline": "The Benefits of Regular Exterior Detailing",
+   "description": "Regular exterior detailing protects paint, helps resale value and makes a car safer to drive. What is included and how it differs from a wash.",
+   "datePublished": "2026-01-03",
+   "dateModified": "2026-01-03",
+   "image": "https://aceepro.com/images/before-after/headlight-restoration-after-car-detailing-northern-colorado.webp",
+   "mainEntityOfPage": "https://aceepro.com/blog/benefits-of-regular-exterior-detailing",
+   "author": {
+    "@type": "Organization",
+    "name": "ACEE Mobile Detailing",
+    "url": "https://aceepro.com/"
+   },
+   "publisher": {
+    "@id": "https://aceepro.com/#business"
+   }
+  },
+  "canonical": "https://aceepro.com/blog/benefits-of-regular-exterior-detailing",
+  "og": {
+   "type": "article",
+   "site_name": "ACEE Mobile Detailing",
+   "title": "Benefits of Regular Exterior Detailing | ACEE Mobile Detailing Blog",
+   "description": "Regular exterior detailing protects paint, helps resale value and makes a car safer to drive. What is included and how it differs from a wash.",
+   "url": "https://aceepro.com/blog/benefits-of-regular-exterior-detailing",
+   "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
+  },
+  "twitter": {
+   "card": "summary_large_image",
+   "title": "Benefits of Regular Exterior Detailing | ACEE Mobile Detailing Blog",
+   "description": "Regular exterior detailing protects paint, helps resale value and makes a car safer to drive. What is included and how it differs from a wash.",
+   "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
+  },
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@id": "https://aceepro.com/#business",
+    "@type": "AutoWash",
+    "name": "ACEE Mobile Detailing",
+    "url": "https://aceepro.com/",
+    "telephone": "+1-970-545-8595"
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://aceepro.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://aceepro.com/blog"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Benefits of Regular Exterior Detailing",
+      "item": "https://aceepro.com/blog/benefits-of-regular-exterior-detailing"
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "The Benefits of Regular Exterior Detailing",
+    "description": "Regular exterior detailing protects paint, helps resale value and makes a car safer to drive. What is included and how it differs from a wash.",
+    "datePublished": "2026-01-03",
+    "dateModified": "2026-01-03",
+    "image": "https://aceepro.com/images/before-after/headlight-restoration-after-car-detailing-northern-colorado.webp",
+    "mainEntityOfPage": "https://aceepro.com/blog/benefits-of-regular-exterior-detailing",
+    "author": {
+     "@type": "Organization",
+     "name": "ACEE Mobile Detailing",
+     "url": "https://aceepro.com/"
+    },
+    "publisher": {
+     "@id": "https://aceepro.com/#business"
+    }
+   }
+  ],
+  "geo": {
+   "geo.region": "US-CO",
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
+  }
+ },
+ "/blog/what-to-expect-from-a-professional-detail": {
+  "title": "What to Expect From Your First Mobile Detail | ACEE Blog",
+  "description": "First time booking a mobile detail? How booking works, what you need to provide, what happens during the appointment and how to get the best result.",
+  "header": "shared",
+  "footer": "custom",
+  "article": {
+   "@context": "https://schema.org",
+   "@type": "BlogPosting",
+   "headline": "What to Expect from a Professional Mobile Detail",
+   "description": "First time booking a mobile detail? How booking works, what you need to provide, what happens during the appointment and how to get the best result.",
+   "datePublished": "2025-12-20",
+   "dateModified": "2025-12-20",
+   "image": "https://aceepro.com/images/family-owned-car-detailing-windsor-co.webp",
+   "mainEntityOfPage": "https://aceepro.com/blog/what-to-expect-from-a-professional-detail",
+   "author": {
+    "@type": "Organization",
+    "name": "ACEE Mobile Detailing",
+    "url": "https://aceepro.com/"
+   },
+   "publisher": {
+    "@id": "https://aceepro.com/#business"
+   }
+  },
+  "canonical": "https://aceepro.com/blog/what-to-expect-from-a-professional-detail",
+  "og": {
+   "type": "article",
+   "site_name": "ACEE Mobile Detailing",
+   "title": "What to Expect From Your First Mobile Detail | ACEE Blog",
+   "description": "First time booking a mobile detail? How booking works, what you need to provide, what happens during the appointment and how to get the best result.",
+   "url": "https://aceepro.com/blog/what-to-expect-from-a-professional-detail",
+   "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
+  },
+  "twitter": {
+   "card": "summary_large_image",
+   "title": "What to Expect From Your First Mobile Detail | ACEE Blog",
+   "description": "First time booking a mobile detail? How booking works, what you need to provide, what happens during the appointment and how to get the best result.",
+   "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
+  },
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@id": "https://aceepro.com/#business",
+    "@type": "AutoWash",
+    "name": "ACEE Mobile Detailing",
+    "url": "https://aceepro.com/",
+    "telephone": "+1-970-545-8595"
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://aceepro.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://aceepro.com/blog"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "What to Expect From Your First Mobile Detail",
+      "item": "https://aceepro.com/blog/what-to-expect-from-a-professional-detail"
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "What to Expect from a Professional Mobile Detail",
+    "description": "First time booking a mobile detail? How booking works, what you need to provide, what happens during the appointment and how to get the best result.",
+    "datePublished": "2025-12-20",
+    "dateModified": "2025-12-20",
+    "image": "https://aceepro.com/images/family-owned-car-detailing-windsor-co.webp",
+    "mainEntityOfPage": "https://aceepro.com/blog/what-to-expect-from-a-professional-detail",
+    "author": {
+     "@type": "Organization",
+     "name": "ACEE Mobile Detailing",
+     "url": "https://aceepro.com/"
+    },
+    "publisher": {
+     "@id": "https://aceepro.com/#business"
+    }
+   }
+  ],
+  "geo": {
+   "geo.region": "US-CO",
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
+  }
  }
 }

@@ -77,6 +77,7 @@ for route,e in m.items():
         town=e['title'].split(' | ')[0].replace('Mobile Car Detailing in ','').replace('Mobile Detailing ','').strip()
         e['jsonld'].append({"@context":"https://schema.org","@type":"Service","name":f"Mobile car detailing in {town}","serviceType":"Mobile car detailing","url":url,"provider":{"@id":f"{SITE}/#business"},"areaServed":{"@type":"City","name":town}})
     e['geo']={"geo.region":"US-CO","geo.placename":"Windsor","geo.position":"40.5853;-105.0844","ICBM":"40.5853, -105.0844"}
+    if e.get('article'): e['jsonld'].append(e['article']); e['og']['type']='article'
     if route=='/404': e['jsonld']=[]
 json.dump(m,open(p,'w'),indent=1)
 # keep the footer's Windsor link on the canonical URL
