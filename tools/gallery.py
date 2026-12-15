@@ -26,8 +26,10 @@ svc={'services/interior-detail':by('interior')[:3],'services/engine-bay-cleaning
      'packages/deluxe-detail':[P[3],P[9]],'packages/acee-signature':[P[1],P[8]],'packages/sonic-detail':[P[6],P[10]],'services/sonic-detail':[P[6]]}
 for page,items in svc.items():
     f=f'{R}/src/pages/{page}.html'; s=open(f).read()
-    s=re.sub(r'<section class="acee-ba-section[^"]*" data-ba="1">.*?<!--/ba-->','',s,flags=re.S)
     sec=section('Before and After','Real results from ACEE jobs. Drag the slider to compare.',items)
+    if 'data-ba="1"' in s:  # replace in place, keep its position
+        s=re.sub(r'<section class="acee-ba-section[^"]*" data-ba="1">.*?<!--/ba-->',lambda m:sec,s,count=1,flags=re.S)
+        open(f,'w').write(s); print('ba ->',page,len(items)); continue
     for a in [r'<section(?:(?!<section).)*?Book Online Now!',r'</main>']:
         m=re.search(a,s,re.S)
         if m: s=s[:m.start()]+sec+s[m.start():]; break
