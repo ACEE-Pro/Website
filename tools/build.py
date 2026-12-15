@@ -14,6 +14,7 @@ meta=json.load(open(f'{S}/pages.json')); IMG=json.load(open(f'{S}/images.json'))
 back={'/images/'+v:k for k,v in IMG.items()}
 part=lambda n: open(f'{S}/partials/{n}.html').read().strip()
 HEAD,HEADER,FOOTER=part('head'),part('header'),part('footer')
+HEAD=re.sub(r'\{\{> ([\w/-]+)\}\}',lambda mm: part(mm.group(1)),HEAD)
 def img(h):
     def r(m):
         p=m.group(2)
