@@ -34,4 +34,5 @@ Before launch: run the build WITHOUT `--preview`, point aceepro.com at the new h
 - Blog: `python3 tools/blog.py` (posts in `tools/blog_posts.py`), then `tools/seo.py`.
 - Service/package pages were restyled once by `tools/polish_services.py` (marker `data-polished`); edit those pages directly now.
 - Shared building blocks: `tools/components.py`, styles under `ax-` in `site.css`. Shared partials: `reviews.html`, `packages.html`.
-- Full rebuild: `python3 tools/towns.py && python3 tools/blog.py && python3 tools/gallery.py && python3 tools/seo.py && python3 tools/build.py --preview`
+- Full rebuild: `sh tools/build_all.sh` (writes `public/` for the preview AND `dist/` for the real site). Commit both.
+- `dist/` is served at aceepro.com by the Cloudflare Worker `acee-site` once DNS is moved. `public/` stays the noindex preview.

@@ -6,8 +6,9 @@ import time
 VER=time.strftime("%Y%m%d%H%M")
 import json,os,re,html,shutil,sys,datetime
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-S=f'{R}/src'; OUT=f'{R}/public'; SITE='https://aceepro.com'
+S=f'{R}/src'; SITE='https://aceepro.com'
 PREVIEW='--preview' in sys.argv
+OUT=f'{R}/public' if PREVIEW else f'{R}/dist'  # public/ = preview (noindex), dist/ = launch build
 E=lambda s: html.escape(s or '',quote=True)
 meta=json.load(open(f'{S}/pages.json')); IMG=json.load(open(f'{S}/images.json'))
 back={'/images/'+v:k for k,v in IMG.items()}
