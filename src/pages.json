@@ -2158,5 +2158,61 @@
     ]
    }
   ]
+ },
+ "/gallery": {
+  "title": "Before and After Car Detailing Photos | Northern Colorado | ACEE",
+  "description": "Real before and after photos from ACEE Mobile Detailing jobs in Windsor, Fort Collins, Loveland and Greeley. Interior detailing, engine bays and headlight restoration.",
+  "canonical": "https://aceepro.com/gallery",
+  "keywords": null,
+  "og": {
+   "type": "website",
+   "site_name": "ACEE Mobile Detailing",
+   "title": "Before and After Car Detailing Photos | Northern Colorado | ACEE",
+   "description": "Real before and after photos from ACEE Mobile Detailing jobs in Windsor, Fort Collins, Loveland and Greeley. Interior detailing, engine bays and headlight restoration.",
+   "url": "https://aceepro.com/gallery",
+   "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
+  },
+  "twitter": {
+   "card": "summary_large_image",
+   "title": "Before and After Car Detailing Photos | Northern Colorado | ACEE",
+   "description": "Real before and after photos from ACEE Mobile Detailing jobs in Windsor, Fort Collins, Loveland and Greeley. Interior detailing, engine bays and headlight restoration.",
+   "image": "https://aceepro.com/images/acee-mobile-detailing-share-image.png"
+  },
+  "geo": {
+   "geo.region": "US-CO",
+   "geo.placename": "Windsor",
+   "geo.position": "40.5853;-105.0844",
+   "ICBM": "40.5853, -105.0844"
+  },
+  "header": "shared",
+  "footer": "shared",
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@id": "https://aceepro.com/#business",
+    "@type": "AutoWash",
+    "name": "ACEE Mobile Detailing",
+    "url": "https://aceepro.com/",
+    "telephone": "+1-970-545-8595"
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://aceepro.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Before and After Car Detailing Photos",
+      "item": "https://aceepro.com/gallery"
+     }
+    ]
+   }
+  ]
  }
 }

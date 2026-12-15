@@ -5,6 +5,7 @@ R=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); SITE='https://ace
 p=f'{R}/src/pages.json'; m=json.load(open(p))
 BIZ='ACEE Mobile Detailing'
 T={
+ '/gallery':('Before and After Car Detailing Photos | Northern Colorado | ACEE','Real before and after photos from ACEE Mobile Detailing jobs in Windsor, Fort Collins, Loveland and Greeley. Interior detailing, engine bays and headlight restoration.'),
  '/about':('About ACEE Mobile Detailing | Family-Owned in Windsor, CO','Meet Amos and Cassidy Baldwin, the family behind ACEE Mobile Detailing in Windsor, CO. Mobile and shop car detailing across Northern Colorado. Call (970) 545-8595.'),
  '/contact':('Contact ACEE Mobile Detailing | Windsor, CO | (970) 545-8595','Call or text (970) 545-8595 or email info@aceepro.com to book mobile car detailing in Windsor, Fort Collins, Loveland, Greeley and Northern Colorado.'),
  '/blog':('Car Detailing Tips & News | ACEE Mobile Detailing Blog','Car care tips for Northern Colorado drivers from ACEE Mobile Detailing in Windsor, CO: interior care, winter mag chloride, ceramic coating and more.'),

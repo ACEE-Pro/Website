@@ -83,3 +83,12 @@ if(h&&!reduce&&window.innerWidth>767){
     wrap.appendChild(track);grid.parentNode.replaceChild(wrap,grid);}
 }
 })();
+
+// before/after sliders
+(function(){
+  document.querySelectorAll('[data-ba]').forEach(function(box){
+    var r=box.querySelector('.acee-ba-range'); if(!r) return;
+    var set=function(v){box.style.setProperty('--pos',v+'%');};
+    r.addEventListener('input',function(){set(r.value);}); set(r.value);
+  });
+})();
