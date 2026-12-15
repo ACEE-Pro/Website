@@ -1,2 +1,4 @@
 <!-- LeadConnector chat bubble, same widget as the old site -->
 <script src="https://beta.leadconnectorhq.com/loader.js" data-resources-url="https://beta.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6a2188492d9563ea414fc2da" defer></script>
+<script>/* Lift the chat bubble above the mobile Call/Book bar on phones */
+(function(){var n=0,t=setInterval(function(){var w=document.querySelector('chat-widget');var r=w&&w.shadowRoot;if(r&&r.querySelector('.lc_text-widget,.lc_text-widget--bubble')){if(!r.getElementById('acee-lift')){var s=document.createElement('style');s.id='acee-lift';s.textContent='@media(max-width:767px){.lc_text-widget,.lc_text-widget--bubble{bottom:92px!important}}';r.appendChild(s)}clearInterval(t)}if(++n>60)clearInterval(t)},500)})();</script>
