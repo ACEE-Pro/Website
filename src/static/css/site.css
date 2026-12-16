@@ -224,3 +224,31 @@ h1,h2{letter-spacing:-.01em}
 .acee-ba-grid:has(> .acee-ba-item:nth-child(2):last-child){grid-template-columns:repeat(2,minmax(0,360px));justify-content:center}
 @media (max-width:600px){.acee-ba-grid:has(> .acee-ba-item:nth-child(2):last-child){grid-template-columns:1fr}}
 .ax-panel .acee-btn-ghost,.ax-sec .acee-btn-ghost{color:#0d0551!important;border-color:rgba(13,5,81,.25)}
+/* estimator v2 */
+.acee-calc-trust{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:8px}
+.acee-calc-trust li{position:relative;padding-left:26px;color:rgba(255,255,255,.82);font-size:.95rem}
+.acee-calc-trust li:before{content:"";position:absolute;left:0;top:.35em;width:14px;height:14px;border-radius:50%;background:var(--acee-glow,#4da3ff);box-shadow:0 0 0 4px rgba(77,163,255,.18)}
+.acee-calc-form legend small{text-transform:none;letter-spacing:0;font-weight:500;color:rgba(255,255,255,.5)}
+.acee-calc-hint{width:100%;margin:2px 0 0;font-size:.82rem;color:rgba(255,255,255,.6)}
+.acee-calc-size.is-flat label{opacity:.45;pointer-events:none}
+.acee-calc-extras label{flex:1 1 180px}
+.acee-calc-extras label span{min-height:44px;flex-direction:row;align-items:center;justify-content:space-between;gap:8px;font-size:.92rem}
+.acee-calc-extras label span b{font-weight:600}
+.acee-calc-extras input:checked+span:after{content:"\2713";font-weight:800}
+.acee-calc-extras label.is-included{cursor:default}
+.acee-calc-extras label.is-included span{border-style:dashed;background:rgba(77,163,255,.12)}
+.acee-calc-extras label.is-included small{color:#8fc6ff;font-weight:700;font-size:.72rem;text-transform:uppercase;letter-spacing:.06em}
+.acee-calc-out{align-items:flex-end}
+.acee-calc-from{display:block;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:4px}
+.acee-calc-time{display:inline-block;margin-top:8px;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.1);font-size:.8rem;color:rgba(255,255,255,.85)}
+.acee-calc-ctas{display:flex;flex-direction:column;align-items:stretch;gap:8px;min-width:200px}
+.acee-calc-ctas .acee-btn{justify-content:center;text-align:center}
+.acee-calc-text{display:block;text-align:center;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.3);color:#fff!important;font-weight:600;font-size:.92rem;transition:background .2s}
+.acee-calc-text:hover{background:rgba(255,255,255,.1)}
+.acee-calc-inc{width:100%;margin-top:6px;border-top:1px solid rgba(255,255,255,.12);padding-top:14px}
+.acee-calc-inc summary{cursor:pointer;font-weight:700;font-size:.9rem;color:rgba(255,255,255,.85)}
+.acee-calc-inc ul{list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:6px 18px}
+.acee-calc-inc li{position:relative;padding-left:20px;font-size:.88rem;color:rgba(255,255,255,.8)}
+.acee-calc-inc li:before{content:"\2713";position:absolute;left:0;color:#8fc6ff;font-weight:800}
+.acee-calc-extra-note{margin:12px 0 0;font-size:.85rem;color:#ffd88a}
+@media(max-width:767px){.acee-calc-ctas{width:100%}.acee-calc-out{align-items:stretch}.acee-calc-extras label{flex:1 1 140px}.acee-calc-extras label span{font-size:.84rem;padding:8px 12px}}

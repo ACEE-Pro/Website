@@ -4,25 +4,53 @@
       <div class="acee-calc-intro">
         <p class="acee-eyebrow">Instant price</p>
         <h2 id="calc-title">Build your detail</h2>
-        <p>Pick a package, your vehicle and how much you want done. Prices are the same ones we charge, with no hidden fees. Final price can change for heavy pet hair, stains or extra dirt.</p>
+        <p>Pick a package, what you want done and your vehicle. These are the same prices we charge, with no hidden fees. Heavy pet hair, deep stains or extra add-ons are quoted after a quick look.</p>
+        <ul class="acee-calc-trust">
+          <li>We come to your home or work across Northern Colorado</li>
+          <li>We bring the equipment, you provide water and power access</li>
+          <li>Upfront pricing, no surprise fees</li>
+        </ul>
       </div>
-      <form class="acee-calc-form" onsubmit="return false">
+      <form class="acee-calc-form" onsubmit="return false" aria-describedby="calc-note">
         <fieldset><legend>1. Package</legend>
-          <label><input type="radio" name="pkg" value="sonic" checked/><span><b>Sonic</b><small>Quick reset, about 1 hr</small></span></label>
-          <label><input type="radio" name="pkg" value="deluxe"/><span><b>Deluxe</b><small>Full interior detail</small></span></label>
+          <label><input type="radio" name="pkg" value="sonic" checked/><span><b>Sonic</b><small>Fast reset</small></span></label>
+          <label><input type="radio" name="pkg" value="deluxe"/><span><b>Deluxe</b><small>Every surface, deep clean</small></span></label>
           <label><input type="radio" name="pkg" value="signature"/><span><b>ACEE Signature</b><small>Our most complete</small></span></label>
         </fieldset>
-        <fieldset><legend>2. Vehicle</legend>
-          <label><input type="radio" name="size" value="std" checked/><span><b>Sedan / small SUV</b><small>or small pickup</small></span></label>
-          <label><input type="radio" name="size" value="xl"/><span><b>XL / large SUV</b><small>large pickup or van</small></span></label>
+        <fieldset><legend>2. What should we detail?</legend>
+          <label><input type="radio" name="cov" value="int" checked/><span><b>Interior</b></span></label>
+          <label><input type="radio" name="cov" value="ext"/><span><b>Exterior</b></span></label>
+          <label><input type="radio" name="cov" value="full"/><span><b>Both</b><small>Best value</small></span></label>
         </fieldset>
-        <fieldset><legend>3. Coverage</legend>
-          <label><input type="radio" name="cov" value="int" checked/><span><b>Interior only</b></span></label>
-          <label><input type="radio" name="cov" value="full"/><span><b>Interior + exterior</b></span></label>
+        <fieldset class="acee-calc-size"><legend>3. Vehicle size</legend>
+          <label><input type="radio" name="size" value="std" checked/><span><b>Standard</b><small>Sedan, small SUV or small pickup</small></span></label>
+          <label><input type="radio" name="size" value="xl"/><span><b>XL</b><small>Large SUV, large pickup or van</small></span></label>
+          <p class="acee-calc-hint" id="calc-size-hint">XL means full-size SUVs like a Tahoe, Yukon or Expedition, full-size pickups, minivans and vans. Not sure? Text us your make and model.</p>
+        </fieldset>
+        <fieldset class="acee-calc-extras"><legend>4. Anything extra? <small>(quoted after a quick look)</small></legend>
+          <label data-x="pet"><input type="checkbox" name="x" value="pet"/><span><b>Pet hair removal</b></span></label>
+          <label data-x="stain"><input type="checkbox" name="x" value="stain"/><span><b>Shampoo + stain removal</b></span></label>
+          <label data-x="engine"><input type="checkbox" name="x" value="engine"/><span><b>Engine bay cleaning</b></span></label>
+          <label data-x="headlight"><input type="checkbox" name="x" value="headlight"/><span><b>Headlight restoration</b></span></label>
+          <label data-x="trim"><input type="checkbox" name="x" value="trim"/><span><b>Black trim restoration</b></span></label>
+          <label data-x="ceramic"><input type="checkbox" name="x" value="ceramic"/><span><b>Ceramic coating</b></span></label>
         </fieldset>
         <div class="acee-calc-out" aria-live="polite">
-          <div><span class="acee-calc-price" id="calc-price">$150</span><span class="acee-calc-note" id="calc-note">Sonic Detail, interior only</span></div>
-          <a class="acee-btn" href="https://app.urable.com/virtual-shop/gcps4J2CbBRbtyAAWeKE" target="_blank" rel="noopener noreferrer">Book this detail</a>
+          <div class="acee-calc-total">
+            <span class="acee-calc-from">Starting at</span>
+            <span class="acee-calc-price" id="calc-price">$150</span>
+            <span class="acee-calc-note" id="calc-note">Sonic Detail, interior, all vehicles</span>
+            <span class="acee-calc-time" id="calc-time">About 1 hour</span>
+          </div>
+          <div class="acee-calc-ctas">
+            <a class="acee-btn" id="calc-book" href="https://app.urable.com/virtual-shop/gcps4J2CbBRbtyAAWeKE" target="_blank" rel="noopener noreferrer">Book this detail</a>
+            <a class="acee-calc-text" id="calc-text" href="sms:+19705458595">Text us this quote</a>
+          </div>
+          <details class="acee-calc-inc" open>
+            <summary>What's included</summary>
+            <ul id="calc-inc"></ul>
+            <p class="acee-calc-extra-note" id="calc-extra-note" hidden></p>
+          </details>
         </div>
       </form>
     </div>

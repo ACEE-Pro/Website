@@ -43,17 +43,54 @@ if(nums.length&&'IntersectionObserver' in window&&!reduce){
   nums.forEach(function(n){co.observe(n);});
 }
 
-// price calculator (prices match the live package tables)
+// price calculator: real ACEE prices (interior + exterior = the two added together)
 var form=document.querySelector('.acee-calc-form');
 if(form){
-  var P={sonic:{int:{std:150,xl:150},full:{std:250,xl:250},name:'Sonic Detail'},
-         deluxe:{int:{std:235,xl:275},full:{std:435,xl:475},name:'Deluxe Detail'},
-         signature:{int:{std:425,xl:475},full:{std:850,xl:1100},name:'ACEE Signature'}};
-  var price=document.getElementById('calc-price'),note=document.getElementById('calc-note');
+  var P={
+    sonic:{name:'Sonic Detail',int:{std:150,xl:150},ext:{std:100,xl:100},full:{std:250,xl:250},
+      time:{int:'About 1 hour',ext:'',full:'About 2 to 3 hours'},
+      inc:{int:['Wipe-down of dash, door panels, cup holders and console','Thorough vacuum of seats, carpets and mats','Leather seat cleaning (if applicable)','Interior glass cleaned'],
+           ext:['Complete hand wash','Bug removal (best effort)','Wheels, tires and wheel wells cleaned','Exterior glass cleaned']},
+      has:[]},
+    deluxe:{name:'Deluxe Detail',int:{std:235,xl:275},ext:{std:200,xl:200},full:{std:435,xl:475},
+      time:{int:'About 2 to 3 hours',ext:'About 2 to 3 hours',full:'About 2 to 3 hours'},
+      inc:{int:['Full wipe-down and detail of all plastics and vinyl','Dash, door panels, cup holders and console','Door jambs','Upholstery and carpet shampoo + stain removal','Leather cleaning and conditioning','Interior glass cleaned','Full interior UV protection'],
+           ext:['Wheels, tires and wheel wells','Door jamb detail','Complete wash','Clay bar / paint decontamination','Bug, tar and tree sap removal','Gas cap degrease and detail','Exterior paint protection','Glass detail and protection']},
+      has:{int:['stain'],ext:[]}},
+    signature:{name:'ACEE Signature',int:{std:425,xl:475},ext:{std:425,xl:625},full:{std:850,xl:1100},
+      time:{int:'About 4 to 6 hours',ext:'About 4 to 6 hours',full:'About 4 to 6 hours'},
+      inc:{int:['Full wipe-down and detail of all plastics and vinyl','Full steam cleaning and extraction','Upholstery and carpet shampoo + stain removal','Headliner cleaning','Ozone odor treatment','Leather cleaning and conditioning','Door jambs, interior glass and UV protection'],
+           ext:['Everything in the Deluxe exterior','Engine bay cleaning','Black trim restoration','Headlight restoration','Gloss enhancement (light surface defects)','1 year ceramic coating']},
+      has:{int:['stain'],ext:['engine','trim','headlight','ceramic']}}
+  };
+  var XN={pet:'pet hair removal',stain:'shampoo + stain removal',engine:'engine bay cleaning',headlight:'headlight restoration',trim:'black trim restoration',ceramic:'ceramic coating'};
+  var $=function(id){return document.getElementById(id)};
   function val(n){var x=form.querySelector('input[name="'+n+'"]:checked');return x?x.value:null;}
-  function upd(){var k=val('pkg'),c=val('cov'),s=val('size'),pk=P[k];var v=pk[c][s];
-    price.textContent='$'+v.toLocaleString('en-US');
-    note.textContent=pk.name+', '+(c==='int'?'interior only':'interior + exterior')+(k==='sonic'?', all vehicles':(s==='xl'?', XL / large vehicle':', sedan / small SUV'));}
+  function upd(){
+    var k=val('pkg'),c=val('cov'),s=val('size'),pk=P[k],v=pk[c][s];
+    var flat=pk[c].std===pk[c].xl;
+    form.querySelector('.acee-calc-size').classList.toggle('is-flat',flat);
+    $('calc-size-hint').textContent=flat?'Same price for every vehicle.':'XL means full-size SUVs like a Tahoe, Yukon or Expedition, full-size pickups, minivans and vans. Not sure? Text us your make and model.';
+    $('calc-price').textContent='$'+v.toLocaleString('en-US');
+    var cov={int:'interior',ext:'exterior',full:'interior + exterior'}[c];
+    var veh=flat?'all vehicles':(s==='xl'?'XL vehicle':'standard vehicle');
+    $('calc-note').textContent=pk.name+', '+cov+', '+veh;
+    var tm=pk.time[c];$('calc-time').hidden=!tm;$('calc-time').textContent=tm?tm+(flat||s==='std'?'':', a bit longer for XL'):'';
+    var parts=c==='full'?['int','ext']:[c],inc=[],has=[];
+    parts.forEach(function(p){inc=inc.concat(pk.inc[p]);has=has.concat((pk.has[p])||[]);});
+    $('calc-inc').innerHTML=inc.map(function(t){return '<li>'+t+'</li>'}).join('');
+    var picked=[],incl=[];
+    form.querySelectorAll('.acee-calc-extras label').forEach(function(l){
+      var x=l.getAttribute('data-x'),cb=l.querySelector('input'),inside=has.indexOf(x)>-1;
+      l.classList.toggle('is-included',inside);cb.disabled=inside;
+      var sm=l.querySelector('small');if(inside&&!sm){sm=document.createElement('small');sm.textContent='Included';l.querySelector('span').appendChild(sm);}if(!inside&&sm)sm.remove();
+      if(inside)incl.push(XN[x]);else if(cb.checked)picked.push(XN[x]);
+    });
+    var en=$('calc-extra-note');
+    if(picked.length){en.hidden=false;en.textContent='Plus '+picked.join(', ')+'. We price these after a quick look at the vehicle, before any work starts.';}else{en.hidden=true;}
+    var msg='Hi ACEE! I would like a quote: '+pk.name+' ('+cov+'), '+veh+', starting at $'+v.toLocaleString('en-US')+(picked.length?'. Extras: '+picked.join(', '):'')+'. My vehicle is: ';
+    $('calc-text').href='sms:+19705458595?&body='+encodeURIComponent(msg);
+  }
   form.addEventListener('change',upd);upd();
   var pre=({'/packages/sonic-detail':'sonic','/packages/deluxe-detail':'deluxe','/packages/acee-signature':'signature'})[location.pathname.replace(/\/$/,'')]; if(pre){var r=form.querySelector('input[name="pkg"][value="'+pre+'"]');if(r){r.checked=true;upd();}}
 }
