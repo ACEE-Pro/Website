@@ -70,7 +70,7 @@ if(form){
     var k=val('pkg'),c=val('cov'),s=val('size'),pk=P[k],v=pk[c][s];
     var flat=pk[c].std===pk[c].xl;
     form.querySelector('.acee-calc-size').classList.toggle('is-flat',flat);
-    $('calc-size-hint').textContent=flat?'Same price for every vehicle.':'XL means full-size SUVs like a Tahoe, Yukon or Expedition, full-size pickups, minivans and vans. Not sure? Text us your make and model.';
+    $('calc-size-hint').textContent=flat?'Same price for every vehicle.':'XL means full-size SUVs like a Tahoe, Yukon or Expedition, every pickup truck (a Tacoma or Ranger too), minivans and vans. Not sure? Text us your make and model.';
     $('calc-price').textContent='$'+v.toLocaleString('en-US');
     var cov={int:'interior',ext:'exterior',full:'interior + exterior'}[c];
     var veh=flat?'all vehicles':(s==='xl'?'XL vehicle':'standard vehicle');
